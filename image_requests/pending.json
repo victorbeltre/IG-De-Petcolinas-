@@ -1,9 +1,9 @@
 {
-  "id": "20261126-205002-kw5s",
+  "id": "20261211-154126-ocqr",
   "type": "imagen",
-  "prompt": "Hyperrealistic 3D medical render, side profile of a translucent glass-like human head lying on an operating room pillow, the brainstem glowing intense red with small glowing molecules clustered around it, the lungs below dim, an anesthesia syringe glowing cyan nearby, cinematic volumetric lighting, deep navy black background, vertical composition, subject in the lower two thirds, upper third dark empty space. No text, no labels, no letters, no numbers.",
+  "prompt": "Portada vertical para video educativo de mascotas. Fondo crema claro, perrito blanco de pelaje claro con manchas marrón rojizo debajo de los ojos, estilo ilustración pintada al óleo digital, colores verde oscuro y naranja como acentos. Texto grande y legible en la parte superior que dice '¿POR QUÉ SE MANCHAN SUS OJITOS?'. Alta calidad, sin marcas de agua.",
   "n": 1,
   "aspect": "9:16",
-  "model": "ultra",
-  "no_people": true
+  "model": "standard",
+  "no_people": false
 }

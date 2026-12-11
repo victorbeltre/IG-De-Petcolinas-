@@ -1,0 +1,12 @@
+{
+  "id": "20261211-154721-8o8j",
+  "prompt": "Escena vertical de producto. Ilustración pintada al óleo digital, estilo cálido. Un envase cilíndrico blanco con tapa azul, con un perro blanco en la etiqueta, al lado de una toallita húmeda para ojos. Fondo crema con pinceladas verdes oscuras y naranjas. Sin texto legible, sin logotipos reales, sin marcas de agua, alta calidad.",
+  "n": 1,
+  "aspect": "9:16",
+  "model": "standard",
+  "no_people": false,
+  "files": [
+    "image.png"
+  ],
+  "status": "done"
+}

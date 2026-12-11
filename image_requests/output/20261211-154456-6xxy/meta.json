@@ -1,0 +1,12 @@
+{
+  "id": "20261211-154456-6xxy",
+  "prompt": "Escena vertical de video educativo. Ilustración pintada al óleo digital, estilo cálido. Primer plano de la cara de un perrito blanco de pelaje claro. Del lagrimal de cada ojo baja una gota líquida marrón rojiza que deja una mancha oscura sobre el pelo blanco. Fondo crema con pinceladas verdes oscuras y naranjas. Sin texto, sin logotipos, sin marcas de agua, alta calidad.",
+  "n": 1,
+  "aspect": "9:16",
+  "model": "standard",
+  "no_people": false,
+  "files": [
+    "image.png"
+  ],
+  "status": "done"
+}

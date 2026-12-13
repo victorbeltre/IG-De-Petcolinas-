@@ -1,0 +1,11 @@
+{
+  "id": "20261213-144920-uoyu",
+  "prompt": "Hand-painted 2D illustrated animation, warm digital oil painting style, cream background with dark green and orange brush strokes. A gentle human hand uses a plain white damp wipe to softly clean below the eye of a fluffy white Maltese dog, wiping downward along the fur; the reddish-brown tear stain lifts away, the fur looks clean and bright, and the dog closes its eyes happily and wags its tail. Everything animated, soft light. Vertical. No text, no labels, no logos, no packaging, no containers.",
+  "model": "gemini-omni-1.1-flash",
+  "aspect": "9:16",
+  "resolution": "720p",
+  "files": [
+    "video.mp4"
+  ],
+  "status": "done"
+}

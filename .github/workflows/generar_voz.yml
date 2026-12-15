@@ -1,0 +1,35 @@
+name: PetColinas - Puente de Voz (Gemini TTS)
+
+# El cliente escribe tts_requests/pending.json y hace push; este workflow genera
+# cada linea con Gemini TTS usando el secret GOOGLE_AI_KEY y commitea los WAV en
+# tts_requests/output/<id>/. El push con GITHUB_TOKEN no vuelve a disparar el workflow.
+
+on:
+  push:
+    paths:
+      - "tts_requests/pending.json"
+
+permissions:
+  contents: write
+
+jobs:
+  generar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install requests
+      - name: Generar voz
+        env:
+          GOOGLE_AI_KEY: ${{ secrets.GOOGLE_AI_KEY }}
+        run: python .github/scripts/bridge_tts.py
+      - name: Commit y push del resultado
+        if: always()
+        run: |
+          git config user.name "PetColinas Bot"
+          git config user.email "petcolinasrd@gmail.com"
+          git add -A tts_requests/
+          git diff --cached --quiet || (git commit -m "Voz generada por el puente Gemini TTS" && git push)

@@ -1,0 +1,61 @@
+{
+ "id": "vacunacion-20261217",
+ "status": "done",
+ "lines": [
+  {
+   "i": 0,
+   "file": "line_00.wav",
+   "model": "gemini-3.8-flash-tts"
+  },
+  {
+   "i": 1,
+   "file": "line_01.wav",
+   "model": "gemini-3.8-flash-tts"
+  },
+  {
+   "i": 2,
+   "file": "line_02.wav",
+   "model": "gemini-3.8-flash-tts"
+  },
+  {
+   "i": 3,
+   "file": "line_03.wav",
+   "model": "gemini-3.8-flash-tts"
+  },
+  {
+   "i": 4,
+   "file": "line_04.wav",
+   "model": "gemini-3.8-flash-tts"
+  },
+  {
+   "i": 5,
+   "file": "line_05.wav",
+   "model": "gemini-3.8-flash-tts"
+  },
+  {
+   "i": 6,
+   "file": "line_06.wav",
+   "model": "gemini-3.8-flash-tts"
+  },
+  {
+   "i": 7,
+   "file": "line_07.wav",
+   "model": "gemini-3.8-flash-tts"
+  },
+  {
+   "i": 8,
+   "file": "line_08.wav",
+   "model": "gemini-3.8-flash-tts"
+  },
+  {
+   "i": 9,
+   "file": "line_09.wav",
+   "model": "gemini-3.8-flash-tts"
+  },
+  {
+   "i": 10,
+   "file": "line_10.wav",
+   "model": "gemini-3.8-flash-tts"
+  }
+ ]
+}

@@ -176,7 +176,7 @@ def partes_referencia(paths):
 
 
 def generar_lote(req, req_id, key):
-    """Pedido con 'items' [{name, prompt}] y 'reference_images' comunes a todos."""
+    """Pedido con 'items' [{name, prompt, reference_images opcional}] y 'reference_images' comunes a todos."""
     import requests
     if not key:
         sys.exit("ERROR: falta GOOGLE_AI_KEY en el entorno.")
@@ -199,7 +199,7 @@ def generar_lote(req, req_id, key):
             hechos.append(destino.name)
             continue
         payload = {
-            "contents": [{"parts": refs + [{"text": str(item["prompt"])}]}],
+            "contents": [{"parts": partes_referencia(item.get("reference_images")) + refs + [{"text": str(item["prompt"])}]}],
             "generationConfig": {"responseModalities": ["IMAGE"],
                                  "imageConfig": {"aspectRatio": aspect, "imageSize": image_size}},
         }

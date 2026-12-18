@@ -26,7 +26,7 @@ MODELO = "gemini-omni-1.1-flash"
 ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/interactions"
 
 # Tope mensual de videos: 30 (aprobado por Victor el 17 dic 2026). El precio
-# pagina de precios, asi que el tope va por cantidad hasta confirmar el costo.
+# de Omni Flash no esta en la pagina de precios; el tope va por cantidad.
 MAX_VIDEOS_POR_MES = int(os.environ.get("MAX_VIDEOS_POR_MES", "30"))
 
 ASPECTOS = {"9:16", "16:9"}

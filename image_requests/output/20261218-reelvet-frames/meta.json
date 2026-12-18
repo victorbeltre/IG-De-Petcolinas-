@@ -1,0 +1,49 @@
+{
+  "id": "20261218-reelvet-frames",
+  "mode": "lote",
+  "model": "standard",
+  "aspect": "9:16",
+  "reference_images": [
+    "assets/personal/nayla_ref_1.png",
+    "assets/personal/nayla_ref_2.png",
+    "assets/petcolinas_reference/vet_exam_2.jpg",
+    "assets/petcolinas_reference/vet_exam_3.jpg",
+    "assets/petcolinas_reference/retail_shelves.jpg"
+  ],
+  "items": [
+    {
+      "name": "s1_hook",
+      "prompt": "Photorealistic vertical 9:16 photo, looks like a real smartphone video frame, natural skin texture, no AI gloss. The woman is the SAME person shown in reference images 1 and 2 (keep her exact face, skin tone, nose ring, smile and clear round transparent glasses): a Dominican veterinarian in her late 20s with wavy shoulder-length copper-auburn hair, wearing a clean white veterinary lab coat over a plain white t-shirt. The patient is the same small fluffy cream-and-white puppy in every scene. Setting matches reference images 3 to 5, the real Petcolinas consulting room: stainless steel exam table, white cabinets with frosted glass doors, white walls with small colorful pop-art animal posters, light grey ceramic floor, cool white LED light. Simple, tidy, real neighborhood clinic in Santo Domingo. No text, no captions, no logos, no watermark. Medium shot. She stands behind the steel exam table with the puppy sitting on it, one hand on the puppy, looking straight into the camera with a curious, playful half-smile as if about to reveal a secret."
+    },
+    {
+      "name": "s2_consulta",
+      "prompt": "Photorealistic vertical 9:16 photo, looks like a real smartphone video frame, natural skin texture, no AI gloss. The woman is the SAME person shown in reference images 1 and 2 (keep her exact face, skin tone, nose ring, smile and clear round transparent glasses): a Dominican veterinarian in her late 20s with wavy shoulder-length copper-auburn hair, wearing a clean white veterinary lab coat over a plain white t-shirt. The patient is the same small fluffy cream-and-white puppy in every scene. Setting matches reference images 3 to 5, the real Petcolinas consulting room: stainless steel exam table, white cabinets with frosted glass doors, white walls with small colorful pop-art animal posters, light grey ceramic floor, cool white LED light. Simple, tidy, real neighborhood clinic in Santo Domingo. No text, no captions, no logos, no watermark. Medium close shot. She listens to the puppy's chest with a stethoscope while the puppy stands on the steel exam table; she glances at the camera, calm and kind."
+    },
+    {
+      "name": "s3_vacunas",
+      "prompt": "Photorealistic vertical 9:16 photo, looks like a real smartphone video frame, natural skin texture, no AI gloss. The woman is the SAME person shown in reference images 1 and 2 (keep her exact face, skin tone, nose ring, smile and clear round transparent glasses): a Dominican veterinarian in her late 20s with wavy shoulder-length copper-auburn hair, wearing a clean white veterinary lab coat over a plain white t-shirt. The patient is the same small fluffy cream-and-white puppy in every scene. Setting matches reference images 3 to 5, the real Petcolinas consulting room: stainless steel exam table, white cabinets with frosted glass doors, white walls with small colorful pop-art animal posters, light grey ceramic floor, cool white LED light. Simple, tidy, real neighborhood clinic in Santo Domingo. No text, no captions, no logos, no watermark. Medium close shot. Wearing light blue exam gloves, she gently holds the puppy on the table and holds a small vaccine syringe near the loose skin at the back of its neck, the puppy calm; she looks at the camera reassuringly."
+    },
+    {
+      "name": "s4_pruebas",
+      "prompt": "Photorealistic vertical 9:16 photo, looks like a real smartphone video frame, natural skin texture, no AI gloss. The woman is the SAME person shown in reference images 1 and 2 (keep her exact face, skin tone, nose ring, smile and clear round transparent glasses): a Dominican veterinarian in her late 20s with wavy shoulder-length copper-auburn hair, wearing a clean white veterinary lab coat over a plain white t-shirt. The patient is the same small fluffy cream-and-white puppy in every scene. Setting matches reference images 3 to 5, the real Petcolinas consulting room: stainless steel exam table, white cabinets with frosted glass doors, white walls with small colorful pop-art animal posters, light grey ceramic floor, cool white LED light. Simple, tidy, real neighborhood clinic in Santo Domingo. No text, no captions, no logos, no watermark. Medium close shot at the counter by the white cabinets. Wearing light blue exam gloves, she holds up a small white rapid diagnostic test cassette toward the camera; a compact microscope and a few blood sample tubes sit on the counter beside her."
+    },
+    {
+      "name": "s5_curas",
+      "prompt": "Photorealistic vertical 9:16 photo, looks like a real smartphone video frame, natural skin texture, no AI gloss. The woman is the SAME person shown in reference images 1 and 2 (keep her exact face, skin tone, nose ring, smile and clear round transparent glasses): a Dominican veterinarian in her late 20s with wavy shoulder-length copper-auburn hair, wearing a clean white veterinary lab coat over a plain white t-shirt. The patient is the same small fluffy cream-and-white puppy in every scene. Setting matches reference images 3 to 5, the real Petcolinas consulting room: stainless steel exam table, white cabinets with frosted glass doors, white walls with small colorful pop-art animal posters, light grey ceramic floor, cool white LED light. Simple, tidy, real neighborhood clinic in Santo Domingo. No text, no captions, no logos, no watermark. Medium close shot. Wearing light blue exam gloves, she gently wraps a soft light-blue bandage around the puppy's front paw on the steel table; the puppy looks calm; she looks up at the camera with a smile."
+    },
+    {
+      "name": "s6_cierre",
+      "prompt": "Photorealistic vertical 9:16 photo, looks like a real smartphone video frame, natural skin texture, no AI gloss. The woman is the SAME person shown in reference images 1 and 2 (keep her exact face, skin tone, nose ring, smile and clear round transparent glasses): a Dominican veterinarian in her late 20s with wavy shoulder-length copper-auburn hair, wearing a clean white veterinary lab coat over a plain white t-shirt. The patient is the same small fluffy cream-and-white puppy in every scene. Setting matches reference images 3 to 5, the real Petcolinas consulting room: stainless steel exam table, white cabinets with frosted glass doors, white walls with small colorful pop-art animal posters, light grey ceramic floor, cool white LED light. Simple, tidy, real neighborhood clinic in Santo Domingo. No text, no captions, no logos, no watermark. Medium shot in the shop area of the same clinic: white metal shelves full of pet food and pet pharmacy products behind her. She holds the puppy in her arms against her chest, smiling warmly at the camera, about to wave goodbye."
+    }
+  ],
+  "files": [
+    "s1_hook.png",
+    "s2_consulta.png",
+    "s3_vacunas.png",
+    "s4_pruebas.png",
+    "s5_curas.png",
+    "s6_cierre.png"
+  ],
+  "errors": {},
+  "status": "done"
+}

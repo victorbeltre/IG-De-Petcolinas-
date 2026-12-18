@@ -1,0 +1,38 @@
+{
+  "id": "20261218-antipara-clips-v2",
+  "engine": "veo",
+  "aspect": "9:16",
+  "items": {
+    "c2_peligro_v2": {
+      "status": "done",
+      "model": "gemini-omni-1.1-flash",
+      "file": "c2_peligro_v2.mp4"
+    },
+    "c3_nexgard_v2": {
+      "status": "done",
+      "model": "gemini-omni-1.1-flash",
+      "file": "c3_nexgard_v2.mp4"
+    },
+    "c4_premio_v2": {
+      "status": "done",
+      "model": "gemini-omni-1.1-flash",
+      "file": "c4_premio_v2.mp4"
+    },
+    "c7_ferox": {
+      "status": "done",
+      "model": "gemini-omni-1.1-flash",
+      "file": "c7_ferox.mp4"
+    },
+    "c6_cta_v2": {
+      "status": "done",
+      "model": "gemini-omni-1.1-flash",
+      "file": "c6_cta_v2.mp4"
+    }
+  },
+  "status": "done",
+  "modelos_video_disponibles": [
+    "gemini-omni-flash-preview",
+    "gemini-omni-1.1-flash",
+    "gemini-omni-1.2-flash"
+  ]
+}

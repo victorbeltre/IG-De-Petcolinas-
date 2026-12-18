@@ -81,6 +81,9 @@ def main() -> None:
         sys.exit(f"ERROR: pending.json invalido: {e}")
 
     req_id = str(req.get("id", "")).strip()
+    if req.get("engine") == "veo":
+        generar_veo(req, req_id)
+        return
     prompt = str(req.get("prompt", "")).strip()
     if not req_id or not prompt:
         sys.exit("ERROR: el pedido necesita 'id' y 'prompt'.")
@@ -162,6 +165,112 @@ def main() -> None:
     }
     (out_dir / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"OK: video en {out_dir / 'video.mp4'}")
+
+
+# ---------------------------------------------------------------------------
+# Modo VEO: varias escenas en un pedido, cada una con su fotograma inicial.
+# Pedido: {"id", "engine": "veo", "aspect", "items": [{"name", "prompt", "first_frame"}]}
+# first_frame es una ruta del repo (p. ej. image_requests/output/<id>/s1.png).
+# Cada escena cuenta 1 en el tope mensual, igual que el modo Omni.
+VEO_MODELOS = ["veo-3.1-fast-generate-preview", "veo-3.1-generate-preview", "veo-3.0-fast-generate-001"]
+API = "https://generativelanguage.googleapis.com/v1beta"
+
+
+def _payloads(prompt, img_b64, mime, aspect):
+    params = {"aspectRatio": aspect, "durationSeconds": 8, "personGeneration": "allow_adult"}
+    if img_b64:
+        yield {"instances": [{"prompt": prompt, "image": {"bytesBase64Encoded": img_b64, "mimeType": mime}}], "parameters": params}
+        yield {"instances": [{"prompt": prompt, "image": {"inlineData": {"mimeType": mime, "data": img_b64}}}], "parameters": params}
+        p2 = dict(params); p2.pop("personGeneration")
+        yield {"instances": [{"prompt": prompt, "image": {"bytesBase64Encoded": img_b64, "mimeType": mime}}], "parameters": p2}
+    else:
+        yield {"instances": [{"prompt": prompt}], "parameters": params}
+
+
+def generar_veo(req, req_id):
+    import time
+    import requests
+    key = os.environ.get("GOOGLE_AI_KEY", "").strip()
+    if not key:
+        sys.exit("ERROR: falta GOOGLE_AI_KEY en el entorno.")
+    headers = {"x-goog-api-key": key, "Content-Type": "application/json"}
+    aspect = req.get("aspect", "9:16")
+    if aspect not in ASPECTOS:
+        aspect = "9:16"
+    modelos = [req["model"]] if req.get("model") else VEO_MODELOS
+    out_dir = OUTPUT_ROOT / req_id
+    out_dir.mkdir(parents=True, exist_ok=True)
+    meta = {"id": req_id, "engine": "veo", "aspect": aspect, "items": {}, "status": "running"}
+
+    pendientes = []
+    for item in req.get("items", [])[:8]:
+        name = "".join(c for c in str(item.get("name", "clip")) if c.isalnum() or c in "-_") or "clip"
+        if (out_dir / f"{name}.mp4").exists():
+            meta["items"][name] = {"status": "done", "file": f"{name}.mp4"}
+            continue
+        uso = leer_uso()
+        clave = mes_actual()
+        usados = int(uso.get(clave, 0))
+        if usados >= MAX_VIDEOS_POR_MES:
+            meta["items"][name] = {"status": "cap_reached", "usados_mes": usados}
+            continue
+        img_b64, mime = None, "image/png"
+        ff = item.get("first_frame")
+        if ff and Path(ff).is_file():
+            img_b64 = base64.b64encode(Path(ff).read_bytes()).decode()
+            mime = "image/png" if ff.lower().endswith(".png") else "image/jpeg"
+        op_name, usado_modelo, ultimo = None, None, ""
+        for m in modelos:
+            for body in _payloads(item["prompt"], img_b64, mime, aspect):
+                r = requests.post(f"{API}/models/{m}:predictLongRunning", headers=headers, json=body, timeout=120)
+                if r.status_code == 200 and r.json().get("name"):
+                    op_name, usado_modelo = r.json()["name"], m
+                    break
+                ultimo = f"{m} HTTP {r.status_code}: {r.text[:300]}"
+                print("Rechazado:", ultimo)
+                if r.status_code == 404:
+                    break
+            if op_name:
+                break
+        if not op_name:
+            meta["items"][name] = {"status": "error", "error": ultimo}
+            continue
+        uso[clave] = usados + 1
+        guardar_uso(uso)
+        print(f"Enviada {name} con {usado_modelo} (mes {clave}: {usados + 1}/{MAX_VIDEOS_POR_MES})")
+        pendientes.append((name, op_name, usado_modelo))
+
+    for name, op_name, m in pendientes:
+        fin = time.time() + 900
+        data = {}
+        while time.time() < fin:
+            r = requests.get(f"{API}/{op_name}", headers=headers, timeout=60)
+            data = r.json() if r.status_code == 200 else {}
+            if data.get("done"):
+                break
+            time.sleep(10)
+        if not data.get("done"):
+            meta["items"][name] = {"status": "timeout", "model": m}
+            continue
+        if data.get("error"):
+            meta["items"][name] = {"status": "error", "model": m, "error": str(data["error"])[:300]}
+            continue
+        samples = (data.get("response", {}).get("generateVideoResponse", {}) or {}).get("generatedSamples") or []
+        uri = samples[0].get("video", {}).get("uri") if samples else None
+        if not uri:
+            filtro = data.get("response", {}).get("generateVideoResponse", {}).get("raiMediaFilteredReasons")
+            meta["items"][name] = {"status": "filtered", "model": m, "reason": str(filtro)[:300]}
+            continue
+        v = requests.get(uri, headers={"x-goog-api-key": key}, timeout=300, allow_redirects=True)
+        if v.status_code != 200:
+            meta["items"][name] = {"status": "error", "model": m, "error": f"descarga HTTP {v.status_code}"}
+            continue
+        (out_dir / f"{name}.mp4").write_bytes(v.content)
+        meta["items"][name] = {"status": "done", "model": m, "file": f"{name}.mp4"}
+        print("OK", name)
+
+    meta["status"] = "done" if any(i.get("status") == "done" for i in meta["items"].values()) else "error"
+    (out_dir / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
 if __name__ == "__main__":

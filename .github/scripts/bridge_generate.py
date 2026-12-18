@@ -70,6 +70,11 @@ def main() -> None:
         print(f"OK: afiche listo en {out_dir}")
         return
 
+    # Modo LOTE con imagenes de referencia: varios prompts en un solo pedido.
+    if req.get("items"):
+        generar_lote(req, req_id, key_env)
+        return
+
     prompt = str(req.get("prompt", "")).strip()
     if not prompt:
         sys.exit("ERROR: el pedido necesita 'prompt'.")
@@ -155,6 +160,84 @@ def main() -> None:
     }
     (out_dir / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"OK: {len(guardadas)} imagen(es) en {out_dir}")
+
+
+def partes_referencia(paths):
+    """Convierte rutas del repo en partes inlineData para generateContent."""
+    partes = []
+    for ruta in paths or []:
+        f = Path(ruta)
+        if not f.is_file():
+            print(f"Aviso: no existe la referencia {ruta}")
+            continue
+        mime = "image/png" if f.suffix.lower() == ".png" else "image/jpeg"
+        partes.append({"inlineData": {"mimeType": mime, "data": base64.b64encode(f.read_bytes()).decode()}})
+    return partes
+
+
+def generar_lote(req, req_id, key):
+    """Pedido con 'items' [{name, prompt}] y 'reference_images' comunes a todos."""
+    import requests
+    if not key:
+        sys.exit("ERROR: falta GOOGLE_AI_KEY en el entorno.")
+    aspect = req.get("aspect", "9:16")
+    if aspect not in ASPECTOS:
+        aspect = "9:16"
+    model = req.get("model", "standard")
+    model_id = MODELOS.get(model, MODELOS["standard"])
+    image_size = TAMANOS.get(model, "2K")
+    refs = partes_referencia(req.get("reference_images"))
+    out_dir = OUTPUT_ROOT / req_id
+    out_dir.mkdir(parents=True, exist_ok=True)
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_id}:generateContent"
+    headers = {"x-goog-api-key": key, "Content-Type": "application/json"}
+    hechos, errores = [], {}
+    for item in req["items"][:8]:
+        name = "".join(c for c in str(item.get("name", "img")) if c.isalnum() or c in "-_") or "img"
+        destino = out_dir / f"{name}.png"
+        if destino.exists():
+            hechos.append(destino.name)
+            continue
+        payload = {
+            "contents": [{"parts": refs + [{"text": str(item["prompt"])}]}],
+            "generationConfig": {"responseModalities": ["IMAGE"],
+                                 "imageConfig": {"aspectRatio": aspect, "imageSize": image_size}},
+        }
+        b64 = None
+        for intento in range(3):
+            try:
+                resp = requests.post(url, headers=headers, json=payload, timeout=180)
+            except requests.RequestException as e:
+                errores[name] = type(e).__name__
+                time.sleep(6)
+                continue
+            if resp.status_code == 200:
+                for cand in resp.json().get("candidates", []):
+                    for part in cand.get("content", {}).get("parts", []):
+                        if part.get("inlineData", {}).get("data"):
+                            b64 = part["inlineData"]["data"]
+                            break
+                    if b64:
+                        break
+                if not b64:
+                    errores[name] = "sin imagen (posible filtro)"
+                break
+            errores[name] = f"HTTP {resp.status_code}: {resp.text[:300]}"
+            if resp.status_code in (400, 403):
+                break
+            time.sleep(6)
+        if b64:
+            destino.write_bytes(base64.b64decode(b64))
+            hechos.append(destino.name)
+            errores.pop(name, None)
+            print("OK", name)
+        else:
+            print("FALLO", name, errores.get(name))
+    meta = {"id": req_id, "mode": "lote", "model": model, "aspect": aspect,
+            "reference_images": req.get("reference_images", []),
+            "items": req["items"], "files": hechos, "errors": errores,
+            "status": "done" if hechos else "error"}
+    (out_dir / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
 if __name__ == "__main__":

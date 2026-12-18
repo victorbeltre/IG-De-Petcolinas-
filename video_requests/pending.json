@@ -1,37 +1,32 @@
 {
-  "id": "20261218-antipara-clips",
+  "id": "20261218-antipara-clips-v2",
   "engine": "veo",
   "aspect": "9:16",
   "items": [
     {
-      "name": "c1_hook",
-      "first_frame": "image_requests/output/20261218-antipara-frames/s1_hook.png",
-      "prompt": "Photorealistic handheld smartphone video, natural motion, real small pet shop and veterinary clinic in Santo Domingo, bright white LED light. The woman keeps the exact same face and look as in the starting image. She speaks Spanish with a warm, friendly Dominican Caribbean accent, clear diction, lips in sync. Audio: only her voice and soft room tone, no music. No subtitles, no on-screen text, no logos. She keeps the dog's fur parted showing the tick, looks into the camera alarmed and says: \"¿Tu perro se rasca y se rasca? Mira esto... ¡una garrapata!\" The dog shakes its head slightly."
+      "name": "c2_peligro_v2",
+      "first_frame": "image_requests/output/20261218-antipara-logo-frames/s2L.png",
+      "prompt": "Photorealistic handheld smartphone video, natural motion, real small pet shop and veterinary clinic in Santo Domingo, bright white LED light. The woman stays EXACTLY the same person as in the starting image for the whole clip: same face, same hair, same earrings, same white polo shirt. The round PetColinas logo on her shirt stays exactly as in the starting image, sharp and unchanged; do not add any other logo, emblem, sign, letters or text anywhere. She speaks Spanish with a warm, friendly Dominican Caribbean accent, at a natural relaxed pace, clear diction, lips in sync. Audio: only her voice and soft room tone, no music. No subtitles, no on-screen text. She looks into the camera, serious and caring, gesturing with her open hand, and says: \"Una garrapata le puede pegar ehrlichia: le da fiebre, deja de comer, sangra por la nariz... y puede ser mortal.\" The dog lifts its eyes toward her."
     },
     {
-      "name": "c2_peligro",
-      "first_frame": "image_requests/output/20261218-antipara-frames/s2_peligro.png",
-      "prompt": "Photorealistic handheld smartphone video, natural motion, real small pet shop and veterinary clinic in Santo Domingo, bright white LED light. The woman keeps the exact same face and look as in the starting image. She speaks Spanish with a warm, friendly Dominican Caribbean accent, clear diction, lips in sync. Audio: only her voice and soft room tone, no music. No subtitles, no on-screen text, no logos. She looks into the camera, serious and caring, gesturing with her open hand, and says: \"Las pulgas y garrapatas le pueden pegar enfermedades graves, como la ehrlichia.\" The dog lifts its eyes toward her."
+      "name": "c3_nexgard_v2",
+      "first_frame": "image_requests/output/20261218-antipara-logo-frames/s3L.png",
+      "prompt": "Photorealistic handheld smartphone video, natural motion, real small pet shop and veterinary clinic in Santo Domingo, bright white LED light. The woman stays EXACTLY the same person as in the starting image for the whole clip: same face, same hair, same earrings, same white polo shirt. The round PetColinas logo on her shirt stays exactly as in the starting image, sharp and unchanged; do not add any other logo, emblem, sign, letters or text anywhere. She speaks Spanish with a warm, friendly Dominican Caribbean accent, at a natural relaxed pace, clear diction, lips in sync. Audio: only her voice and soft room tone, no music. No subtitles, no on-screen text. She shows the chewable tablet to the camera, smiling, and says: \"NexGard Spectra: una tableta con sabor a carne, una vez al mes, contra pulgas, garrapatas y lombrices.\" The dog beside her wags its tail."
     },
     {
-      "name": "c3_tableta",
-      "first_frame": "image_requests/output/20261218-antipara-frames/s3_tableta.png",
-      "prompt": "Photorealistic handheld smartphone video, natural motion, real small pet shop and veterinary clinic in Santo Domingo, bright white LED light. The woman keeps the exact same face and look as in the starting image. She speaks Spanish with a warm, friendly Dominican Caribbean accent, clear diction, lips in sync. Audio: only her voice and soft room tone, no music. No subtitles, no on-screen text, no logos. She shows the chewable tablet to the camera, smiling, and says: \"Con una sola tableta masticable lo proteges por fuera y por dentro.\" The dog beside her wags its tail."
+      "name": "c4_premio_v2",
+      "first_frame": "image_requests/output/20261218-antipara-logo-frames/s4L.png",
+      "prompt": "Photorealistic handheld smartphone video, natural motion, real small pet shop and veterinary clinic in Santo Domingo, bright white LED light. The woman stays EXACTLY the same person as in the starting image for the whole clip: same face, same hair, same earrings, same white polo shirt. The round PetColinas logo on her shirt stays exactly as in the starting image, sharp and unchanged; do not add any other logo, emblem, sign, letters or text anywhere. She speaks Spanish with a warm, friendly Dominican Caribbean accent, at a natural relaxed pace, clear diction, lips in sync. Audio: only her voice and soft room tone, no music. No subtitles, no on-screen text. The dog happily eats the chewable tablet from her open palm and licks her hand; she laughs, looks at the camera and says: \"¡Se la come como un premio! Y además lo protege del gusano del corazón.\""
     },
     {
-      "name": "c4_premio",
-      "first_frame": "image_requests/output/20261218-antipara-frames/s4_premio.png",
-      "prompt": "Photorealistic handheld smartphone video, natural motion, real small pet shop and veterinary clinic in Santo Domingo, bright white LED light. The woman keeps the exact same face and look as in the starting image. She speaks Spanish with a warm, friendly Dominican Caribbean accent, clear diction, lips in sync. Audio: only her voice and soft room tone, no music. No subtitles, no on-screen text, no logos. The dog happily eats the chewable tablet from her open palm and licks her hand; she laughs and says to the camera: \"¡Y se la come como si fuera un premio!\""
+      "name": "c7_ferox",
+      "first_frame": "image_requests/output/20261218-antipara-logo-frames/s7L.png",
+      "prompt": "Photorealistic handheld smartphone video, natural motion, real small pet shop and veterinary clinic in Santo Domingo, bright white LED light. The woman stays EXACTLY the same person as in the starting image for the whole clip: same face, same hair, same earrings, same white polo shirt. The round PetColinas logo on her shirt stays exactly as in the starting image, sharp and unchanged; do not add any other logo, emblem, sign, letters or text anywhere. She speaks Spanish with a warm, friendly Dominican Caribbean accent, at a natural relaxed pace, clear diction, lips in sync. Audio: only her voice and soft room tone, no music. No subtitles, no on-screen text. Holding the small white box and showing three fingers, she says to the camera with a friendly smile: \"¿Prefieres cada tres meses? Ferox lo protege de pulgas, garrapatas y ácaros.\" The dog looks up at her and wags its tail."
     },
     {
-      "name": "c5_delivery",
-      "first_frame": "image_requests/output/20261218-antipara-frames/s5_delivery.png",
-      "prompt": "Photorealistic handheld smartphone video, natural motion, bright afternoon sun in a Santo Domingo neighborhood. The delivery rider hands the small white paper bag to the smiling woman at her door; she takes it happily and the small white dog in her arms sniffs the bag excitedly; the rider waves and walks back toward his motorcycle. Audio: street ambience, a light happy 'gracias' from the woman, the dog's short excited bark, no music. No subtitles, no on-screen text, no logos."
-    },
-    {
-      "name": "c6_cta",
-      "first_frame": "image_requests/output/20261218-antipara-frames/s6_cta.png",
-      "prompt": "Photorealistic handheld smartphone video, natural motion, real small pet shop and veterinary clinic in Santo Domingo, bright white LED light. The woman keeps the exact same face and look as in the starting image. She speaks Spanish with a warm, friendly Dominican Caribbean accent, clear diction, lips in sync. Audio: only her voice and soft room tone, no music. No subtitles, no on-screen text, no logos. She holds the phone toward the camera, smiling warmly, and says: \"Escríbenos por WhatsApp y te lo llevamos a tu casa con delivery.\" Then she winks and the dog barks once happily."
+      "name": "c6_cta_v2",
+      "first_frame": "image_requests/output/20261218-antipara-logo-frames/s6L.png",
+      "prompt": "Photorealistic handheld smartphone video, natural motion, real small pet shop and veterinary clinic in Santo Domingo, bright white LED light. The woman stays EXACTLY the same person as in the starting image for the whole clip: same face, same hair, same earrings, same white polo shirt. The round PetColinas logo on her shirt stays exactly as in the starting image, sharp and unchanged; do not add any other logo, emblem, sign, letters or text anywhere. She speaks Spanish with a warm, friendly Dominican Caribbean accent, at a natural relaxed pace, clear diction, lips in sync. Audio: only her voice and soft room tone, no music. No subtitles, no on-screen text. She holds the phone toward the camera, smiling warmly, and says: \"Escríbenos por WhatsApp y te lo llevamos a tu casa con delivery.\" Then she winks and the dog barks once happily."
     }
   ]
 }

@@ -1,0 +1,48 @@
+{
+  "id": "20261218-antipara-frames",
+  "mode": "lote",
+  "model": "standard",
+  "aspect": "9:16",
+  "reference_images": [
+    "assets/personal/laura_ref_1.png",
+    "assets/personal/laura_ref_2.png",
+    "assets/petcolinas_reference/reception_desk.jpg",
+    "assets/petcolinas_reference/retail_shelves.jpg"
+  ],
+  "items": [
+    {
+      "name": "s1_hook",
+      "prompt": "Photorealistic vertical 9:16 photo, looks like a real smartphone video frame, natural skin texture, no AI gloss. The woman is the SAME person shown in reference images 1 and 2 (keep her exact face, skin tone, eyebrows, warm smile, small gold hoop earrings and long straight black hair parted in the middle): a young Dominican receptionist in her mid 20s, wearing a plain white polo shirt with no logo. The dog is the same medium-sized short-haired tan-and-white mixed-breed dog with floppy ears and a red collar in every scene. Setting matches reference images 3 and 4, the real Petcolinas pet shop and vet clinic: wooden-front reception counter, sage green and blue walls, white shelves with pet products, light grey ceramic floor, bright white LED ceiling lights. Simple, tidy, real neighborhood shop in Santo Domingo. No text, no captions, no logos, no brand names, no watermark. Medium close shot. The dog sits on the reception counter; she parts the fur behind the dog's ear with her fingers revealing a small brown tick on the skin, and looks into the camera with a surprised, worried expression, eyebrows raised."
+    },
+    {
+      "name": "s2_peligro",
+      "prompt": "Photorealistic vertical 9:16 photo, looks like a real smartphone video frame, natural skin texture, no AI gloss. The woman is the SAME person shown in reference images 1 and 2 (keep her exact face, skin tone, eyebrows, warm smile, small gold hoop earrings and long straight black hair parted in the middle): a young Dominican receptionist in her mid 20s, wearing a plain white polo shirt with no logo. The dog is the same medium-sized short-haired tan-and-white mixed-breed dog with floppy ears and a red collar in every scene. Setting matches reference images 3 and 4, the real Petcolinas pet shop and vet clinic: wooden-front reception counter, sage green and blue walls, white shelves with pet products, light grey ceramic floor, bright white LED ceiling lights. Simple, tidy, real neighborhood shop in Santo Domingo. No text, no captions, no logos, no brand names, no watermark. Medium close shot behind the reception counter, the dog beside her with its head on the counter. She looks straight into the camera, serious but kind, one hand raised slightly as if explaining something important."
+    },
+    {
+      "name": "s3_tableta",
+      "prompt": "Photorealistic vertical 9:16 photo, looks like a real smartphone video frame, natural skin texture, no AI gloss. The woman is the SAME person shown in reference images 1 and 2 (keep her exact face, skin tone, eyebrows, warm smile, small gold hoop earrings and long straight black hair parted in the middle): a young Dominican receptionist in her mid 20s, wearing a plain white polo shirt with no logo. The dog is the same medium-sized short-haired tan-and-white mixed-breed dog with floppy ears and a red collar in every scene. Setting matches reference images 3 and 4, the real Petcolinas pet shop and vet clinic: wooden-front reception counter, sage green and blue walls, white shelves with pet products, light grey ceramic floor, bright white LED ceiling lights. Simple, tidy, real neighborhood shop in Santo Domingo. No text, no captions, no logos, no brand names, no watermark. Medium shot in front of the white shelves with pet products. She holds up to the camera a small plain unbranded medicine box in one hand and a single brown chewable tablet between two fingers of the other hand, smiling confidently."
+    },
+    {
+      "name": "s4_premio",
+      "prompt": "Photorealistic vertical 9:16 photo, looks like a real smartphone video frame, natural skin texture, no AI gloss. The woman is the SAME person shown in reference images 1 and 2 (keep her exact face, skin tone, eyebrows, warm smile, small gold hoop earrings and long straight black hair parted in the middle): a young Dominican receptionist in her mid 20s, wearing a plain white polo shirt with no logo. The dog is the same medium-sized short-haired tan-and-white mixed-breed dog with floppy ears and a red collar in every scene. Setting matches reference images 3 and 4, the real Petcolinas pet shop and vet clinic: wooden-front reception counter, sage green and blue walls, white shelves with pet products, light grey ceramic floor, bright white LED ceiling lights. Simple, tidy, real neighborhood shop in Santo Domingo. No text, no captions, no logos, no brand names, no watermark. Close shot. She crouches next to the happy dog on the grey floor and offers the brown chewable tablet on her open palm; the dog is about to take it, tail wagging, she laughs."
+    },
+    {
+      "name": "s5_delivery",
+      "prompt": "Photorealistic vertical 9:16 photo, looks like a real smartphone video frame, natural skin texture, no AI gloss. The woman is the SAME person shown in reference images 1 and 2 (keep her exact face, skin tone, eyebrows, warm smile, small gold hoop earrings and long straight black hair parted in the middle): a young Dominican receptionist in her mid 20s, wearing a plain white polo shirt with no logo. The dog is the same medium-sized short-haired tan-and-white mixed-breed dog with floppy ears and a red collar in every scene. Setting matches reference images 3 and 4, the real Petcolinas pet shop and vet clinic: wooden-front reception counter, sage green and blue walls, white shelves with pet products, light grey ceramic floor, bright white LED ceiling lights. Simple, tidy, real neighborhood shop in Santo Domingo. No text, no captions, no logos, no brand names, no watermark. Different setting: the front door of a modest colorful house in a Santo Domingo neighborhood, bright afternoon sun. A delivery rider with a plain red helmet and plain dark jacket, motorcycle parked behind him, hands a small white paper bag to a smiling woman in her 40s holding a small fluffy white dog at her doorstep. Nobody looks at the camera. This scene does not include the receptionist."
+    },
+    {
+      "name": "s6_cta",
+      "prompt": "Photorealistic vertical 9:16 photo, looks like a real smartphone video frame, natural skin texture, no AI gloss. The woman is the SAME person shown in reference images 1 and 2 (keep her exact face, skin tone, eyebrows, warm smile, small gold hoop earrings and long straight black hair parted in the middle): a young Dominican receptionist in her mid 20s, wearing a plain white polo shirt with no logo. The dog is the same medium-sized short-haired tan-and-white mixed-breed dog with floppy ears and a red collar in every scene. Setting matches reference images 3 and 4, the real Petcolinas pet shop and vet clinic: wooden-front reception counter, sage green and blue walls, white shelves with pet products, light grey ceramic floor, bright white LED ceiling lights. Simple, tidy, real neighborhood shop in Santo Domingo. No text, no captions, no logos, no brand names, no watermark. Medium close shot at the reception counter, the dog sitting next to her. She holds her smartphone toward the camera showing a generic chat screen with green bubbles (no readable text), smiling warmly and inviting."
+    }
+  ],
+  "files": [
+    "s1_hook.png",
+    "s2_peligro.png",
+    "s3_tableta.png",
+    "s4_premio.png",
+    "s5_delivery.png",
+    "s6_cta.png"
+  ],
+  "errors": {},
+  "status": "done"
+}

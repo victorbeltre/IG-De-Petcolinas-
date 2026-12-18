@@ -197,10 +197,27 @@ def generar_veo(req, req_id):
     aspect = req.get("aspect", "9:16")
     if aspect not in ASPECTOS:
         aspect = "9:16"
-    modelos = [req["model"]] if req.get("model") else VEO_MODELOS
     out_dir = OUTPUT_ROOT / req_id
     out_dir.mkdir(parents=True, exist_ok=True)
     meta = {"id": req_id, "engine": "veo", "aspect": aspect, "items": {}, "status": "running"}
+    # Descubrir que modelos de video tiene esta clave (los nombres fijos dieron 404).
+    disponibles = []
+    try:
+        lm = requests.get(f"{API}/models?pageSize=1000", headers=headers, timeout=60)
+        for mdl in lm.json().get("models", []):
+            nombre = mdl["name"].split("/")[-1]
+            if "predictLongRunning" in mdl.get("supportedGenerationMethods", []) or "veo" in nombre or "omni" in nombre:
+                disponibles.append(nombre)
+    except Exception as e:
+        print("No se pudo listar modelos:", type(e).__name__)
+    meta["modelos_video_disponibles"] = disponibles
+    print("Modelos de video disponibles:", disponibles)
+    veos = [m for m in disponibles if "veo" in m]
+    veos.sort(key=lambda n: ("fast" not in n, "3.1" not in n, "preview" in n))
+    modelos = [req["model"]] if req.get("model") else (veos or [])
+    if not modelos:
+        # Sin Veo en esta clave: usar Omni Flash con la imagen como entrada.
+        return generar_omni_con_imagen(req, req_id, out_dir, meta, headers, aspect)
 
     pendientes = []
     for item in req.get("items", [])[:8]:
@@ -269,6 +286,60 @@ def generar_veo(req, req_id):
         meta["items"][name] = {"status": "done", "model": m, "file": f"{name}.mp4"}
         print("OK", name)
 
+    meta["status"] = "done" if any(i.get("status") == "done" for i in meta["items"].values()) else "error"
+    (out_dir / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
+def generar_omni_con_imagen(req, req_id, out_dir, meta, headers, aspect):
+    """Omni Flash (Interactions API) con el fotograma inicial como entrada de imagen."""
+    import requests
+    for item in req.get("items", [])[:8]:
+        name = "".join(c for c in str(item.get("name", "clip")) if c.isalnum() or c in "-_") or "clip"
+        if (out_dir / f"{name}.mp4").exists():
+            meta["items"][name] = {"status": "done", "file": f"{name}.mp4"}
+            continue
+        uso = leer_uso(); clave = mes_actual(); usados = int(uso.get(clave, 0))
+        if usados >= MAX_VIDEOS_POR_MES:
+            meta["items"][name] = {"status": "cap_reached", "usados_mes": usados}
+            continue
+        ff = item.get("first_frame")
+        partes = []
+        if ff and Path(ff).is_file():
+            mime = "image/png" if ff.lower().endswith(".png") else "image/jpeg"
+            partes.append({"type": "image", "data": base64.b64encode(Path(ff).read_bytes()).decode(), "mime_type": mime})
+        partes.append({"type": "text", "text": "Animate this exact starting image into a video. " + item["prompt"]})
+        payload = {"model": MODELO, "input": partes,
+                   "response_format": {"type": "video", "aspect_ratio": aspect, "resolution": "720p"}}
+        uso[clave] = usados + 1
+        guardar_uso(uso)
+        print(f"Omni {name} (mes {clave}: {usados + 1}/{MAX_VIDEOS_POR_MES})")
+        try:
+            r = requests.post(ENDPOINT, headers=headers, json=payload, timeout=600)
+        except requests.RequestException as e:
+            meta["items"][name] = {"status": "error", "error": type(e).__name__}
+            continue
+        if r.status_code != 200:
+            meta["items"][name] = {"status": "error", "error": f"HTTP {r.status_code}: {r.text[:300]}"}
+            if r.status_code == 400:
+                # Peticion mal formada: no se genero nada; devolver el conteo.
+                uso[clave] = usados; guardar_uso(uso)
+            continue
+        hallado = buscar_video(r.json())
+        if not hallado:
+            meta["items"][name] = {"status": "filtered", "keys": list(r.json().keys())}
+            continue
+        tipo, valor = hallado
+        if tipo == "b64":
+            vb = base64.b64decode(valor)
+        else:
+            v = requests.get(valor, headers={"x-goog-api-key": headers["x-goog-api-key"]}, timeout=600)
+            vb = v.content if v.status_code == 200 else b""
+        if not vb:
+            meta["items"][name] = {"status": "error", "error": "descarga fallida"}
+            continue
+        (out_dir / f"{name}.mp4").write_bytes(vb)
+        meta["items"][name] = {"status": "done", "model": MODELO, "file": f"{name}.mp4"}
+        print("OK", name)
     meta["status"] = "done" if any(i.get("status") == "done" for i in meta["items"].values()) else "error"
     (out_dir / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
 

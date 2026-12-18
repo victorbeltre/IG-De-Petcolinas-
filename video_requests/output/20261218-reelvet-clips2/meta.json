@@ -1,0 +1,43 @@
+{
+  "id": "20261218-reelvet-clips2",
+  "engine": "veo",
+  "aspect": "9:16",
+  "items": {
+    "c1_hook": {
+      "status": "done",
+      "model": "gemini-omni-1.1-flash",
+      "file": "c1_hook.mp4"
+    },
+    "c2_consulta": {
+      "status": "done",
+      "model": "gemini-omni-1.1-flash",
+      "file": "c2_consulta.mp4"
+    },
+    "c3_vacunas": {
+      "status": "done",
+      "model": "gemini-omni-1.1-flash",
+      "file": "c3_vacunas.mp4"
+    },
+    "c4_pruebas": {
+      "status": "done",
+      "model": "gemini-omni-1.1-flash",
+      "file": "c4_pruebas.mp4"
+    },
+    "c5_curas": {
+      "status": "done",
+      "model": "gemini-omni-1.1-flash",
+      "file": "c5_curas.mp4"
+    },
+    "c6_cierre": {
+      "status": "done",
+      "model": "gemini-omni-1.1-flash",
+      "file": "c6_cierre.mp4"
+    }
+  },
+  "status": "done",
+  "modelos_video_disponibles": [
+    "gemini-omni-flash-preview",
+    "gemini-omni-1.1-flash",
+    "gemini-omni-1.2-flash"
+  ]
+}

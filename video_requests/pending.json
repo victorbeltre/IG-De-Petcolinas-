@@ -1,6 +1,37 @@
 {
-  "id": "20261218-024507-flw1",
-  "prompt": "Photorealistic vertical video, handheld 35mm cinematic look at eye level. A friendly medium-sized mixed-breed dog with short tan and white fur and floppy ears stands calmly in a stainless steel grooming tub inside a clean, modern dog grooming salon. A groomer's hands in blue gloves gently massage white shampoo foam into the dog's back while warm water runs from a handheld shower head; the dog blinks, relaxes and wags its tail. Slow push-in toward the dog's happy face. Warm golden lighting, soft bokeh background of white tiles, towels and grooming products. Natural fur texture and real water droplets. Ambient sound of running water. No text, no labels, no logos.",
+  "id": "20261218-reelvet-clips",
+  "engine": "veo",
   "aspect": "9:16",
-  "resolution": "720p"
+  "items": [
+    {
+      "name": "c1_hook",
+      "first_frame": "image_requests/output/20261218-reelvet-frames/s1_hook.png",
+      "prompt": "Photorealistic handheld smartphone video, natural motion, real small veterinary clinic in Santo Domingo, cool white LED light. The veterinarian keeps the exact same face and look as in the starting image. She speaks Spanish with a warm, friendly Dominican Caribbean accent, clear diction, lips in sync. Audio: only her voice and soft room tone, no music. No subtitles, no on-screen text, no logos. She leans slightly toward the camera with a playful look, raises one eyebrow and says: \"¿Tú creías que en Petcolinas solo bañamos perritos? Mira todo lo que hacemos aquí.\" The puppy wags its tail on the table."
+    },
+    {
+      "name": "c2_consulta",
+      "first_frame": "image_requests/output/20261218-reelvet-frames/s2_consulta.png",
+      "prompt": "Photorealistic handheld smartphone video, natural motion, real small veterinary clinic in Santo Domingo, cool white LED light. The veterinarian keeps the exact same face and look as in the starting image. She speaks Spanish with a warm, friendly Dominican Caribbean accent, clear diction, lips in sync. Audio: only her voice and soft room tone, no music. No subtitles, no on-screen text, no logos. She moves the stethoscope on the puppy's chest, then looks at the camera and says: \"Hacemos consulta veterinaria: revisamos su corazón, sus oídos, su piel y su peso.\" The puppy tilts its head."
+    },
+    {
+      "name": "c3_vacunas",
+      "first_frame": "image_requests/output/20261218-reelvet-frames/s3_vacunas.png",
+      "prompt": "Photorealistic handheld smartphone video, natural motion, real small veterinary clinic in Santo Domingo, cool white LED light. The veterinarian keeps the exact same face and look as in the starting image. She speaks Spanish with a warm, friendly Dominican Caribbean accent, clear diction, lips in sync. Audio: only her voice and soft room tone, no music. No subtitles, no on-screen text, no logos. She gently and quickly gives the subcutaneous vaccine at the back of the neck, strokes the calm puppy, then looks at the camera and says: \"Vacunamos perros y gatos, desde su primera vacuna hasta el refuerzo de cada año.\""
+    },
+    {
+      "name": "c4_pruebas",
+      "first_frame": "image_requests/output/20261218-reelvet-frames/s4_pruebas.png",
+      "prompt": "Photorealistic handheld smartphone video, natural motion, real small veterinary clinic in Santo Domingo, cool white LED light. The veterinarian keeps the exact same face and look as in the starting image. She speaks Spanish with a warm, friendly Dominican Caribbean accent, clear diction, lips in sync. Audio: only her voice and soft room tone, no music. No subtitles, no on-screen text, no logos. She shows the rapid test cassette to the camera, then points to the microscope and sample tubes and says: \"Hacemos pruebas rápidas, hemograma, coprológico y citologías, aquí mismo.\" The puppy watches beside her."
+    },
+    {
+      "name": "c5_curas",
+      "first_frame": "image_requests/output/20261218-reelvet-frames/s5_curas.png",
+      "prompt": "Photorealistic handheld smartphone video, natural motion, real small veterinary clinic in Santo Domingo, cool white LED light. The veterinarian keeps the exact same face and look as in the starting image. She speaks Spanish with a warm, friendly Dominican Caribbean accent, clear diction, lips in sync. Audio: only her voice and soft room tone, no music. No subtitles, no on-screen text, no logos. She finishes wrapping the soft bandage on the puppy's paw, pats it softly, looks at the camera and says: \"También limpiamos heridas y aplicamos tratamientos y desparasitantes.\""
+    },
+    {
+      "name": "c6_cierre",
+      "first_frame": "image_requests/output/20261218-reelvet-frames/s6_cierre.png",
+      "prompt": "Photorealistic handheld smartphone video, natural motion, real small veterinary clinic in Santo Domingo, cool white LED light. The veterinarian keeps the exact same face and look as in the starting image. She speaks Spanish with a warm, friendly Dominican Caribbean accent, clear diction, lips in sync. Audio: only her voice and soft room tone, no music. No subtitles, no on-screen text, no logos. Holding the puppy, she smiles at the camera and says: \"Y tenemos farmacia veterinaria. Escríbenos por WhatsApp y agenda tu cita.\" Then she waves goodbye and the puppy licks her chin."
+    }
+  ]
 }

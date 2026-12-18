@@ -1,0 +1,28 @@
+{
+  "id": "20261218-antipara-fix-frames2",
+  "mode": "lote",
+  "model": "standard",
+  "aspect": "9:16",
+  "reference_images": [
+    "assets/personal/laura_ref_1.png",
+    "assets/personal/laura_ref_2.png",
+    "image_requests/output/20261218-antipara-frames/s3_tableta.png",
+    "image_requests/output/20261218-antipara-frames/s6_cta.png"
+  ],
+  "items": [
+    {
+      "name": "s7_ferox",
+      "prompt": "Photorealistic vertical 9:16 photo, looks like a real smartphone video frame, natural skin texture, no AI gloss. The woman is EXACTLY the same person as in reference images 1, 2, 3 and 4: same face shape, same round cheeks, same eyebrows, same nose, same smile, same skin tone, same small gold hoop earrings, same long straight black hair parted in the middle. She wears the same plain white polo shirt as in reference images 3 and 4, completely plain with NO logo, NO emblem, NO embroidery, NO print. The dog is the same medium-sized short-haired tan-and-white mixed-breed dog with floppy ears and a red collar. Setting: the same pet shop reception as reference image 4: wooden-slat reception counter, sage green wall, white shelves with pet products, bright white LED light. The walls and the counter have NO signs, NO letters, NO logos. No text anywhere, no watermark. Medium close shot behind the reception counter: she holds up toward the camera a small plain unbranded white medicine box in one hand and raises three fingers of the other hand as if saying 'three months', confident friendly smile; the dog sits on the floor beside the counter looking up at her."
+    },
+    {
+      "name": "s7_ferox_b",
+      "prompt": "Photorealistic vertical 9:16 photo, looks like a real smartphone video frame, natural skin texture, no AI gloss. The woman is EXACTLY the same person as in reference images 1, 2, 3 and 4: same face shape, same round cheeks, same eyebrows, same nose, same smile, same skin tone, same small gold hoop earrings, same long straight black hair parted in the middle. She wears the same plain white polo shirt as in reference images 3 and 4, completely plain with NO logo, NO emblem, NO embroidery, NO print. The dog is the same medium-sized short-haired tan-and-white mixed-breed dog with floppy ears and a red collar. Setting: the same pet shop reception as reference image 4: wooden-slat reception counter, sage green wall, white shelves with pet products, bright white LED light. The walls and the counter have NO signs, NO letters, NO logos. No text anywhere, no watermark. Medium close shot behind the reception counter: she holds up toward the camera a small plain unbranded white medicine box in one hand and raises three fingers of the other hand as if saying 'three months', confident friendly smile; the dog sits on the floor beside the counter looking up at her."
+    }
+  ],
+  "files": [
+    "s7_ferox.png",
+    "s7_ferox_b.png"
+  ],
+  "errors": {},
+  "status": "done"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "20261227-plan-clips",
+  "engine": "veo",
+  "aspect": "9:16",
+  "items": {
+    "c1_hook": {
+      "status": "done",
+      "model": "gemini-omni-1.1-flash",
+      "file": "c1_hook.mp4"
+    },
+    "c2_vacuna": {
+      "status": "done",
+      "model": "gemini-omni-1.1-flash",
+      "file": "c2_vacuna.mp4"
+    },
+    "c3_chequeo": {
+      "status": "done",
+      "model": "gemini-omni-1.1-flash",
+      "file": "c3_chequeo.mp4"
+    },
+    "c4_laboratorio": {
+      "status": "done",
+      "model": "gemini-omni-1.1-flash",
+      "file": "c4_laboratorio.mp4"
+    },
+    "c5_gato": {
+      "status": "done",
+      "model": "gemini-omni-1.1-flash",
+      "file": "c5_gato.mp4"
+    },
+    "c6_cta": {
+      "status": "done",
+      "model": "gemini-omni-1.1-flash",
+      "file": "c6_cta.mp4"
+    }
+  },
+  "status": "done",
+  "modelos_video_disponibles": [
+    "gemini-omni-flash-preview",
+    "gemini-omni-1.1-flash",
+    "gemini-omni-1.2-flash"
+  ]
+}

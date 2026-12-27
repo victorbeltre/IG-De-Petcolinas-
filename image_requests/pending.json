@@ -1,54 +1,70 @@
 {
-  "id": "20261218-grooming-frames",
+  "id": "20261227-plan-frames",
   "type": "imagen",
   "model": "standard",
   "aspect": "9:16",
   "reference_images": [],
   "items": [
     {
-      "name": "f1_antes",
+      "name": "p1_hook",
       "reference_images": [
-        "image_requests/output/20261218-antipara-logo-frames/s3L.png",
-        "assets/personal/laura_ref_1.png",
+        "image_requests/output/20261218-reelvet-frames/s1_hook.png",
+        "assets/personal/nayla_ref_1.png",
         "assets/logo_petcolinas.png",
-        "assets/petcolinas_reference/grooming_table.jpg"
+        "assets/petcolinas_reference/vet_exam_1.jpg"
       ],
-      "prompt": "Photorealistic vertical 9:16 smartphone photo, natural and candid, like a real Instagram reel frame, shot inside a small real pet grooming salon in Santo Domingo: white walls, light ceramic floor, cold white LED light, black grooming table with a metal arm, a yellow towel, a yellow pet dryer. Simple, tidy neighborhood salon, NOT a luxury spa. The woman is EXACTLY the same woman as in the FIRST reference image: same face, same long straight black hair with middle part, same small gold hoop earrings, same smile, same white polo shirt with the round PetColinas logo (black dog and orange cat, word PetColinas under it) embroidered on the left chest exactly as in the first image and the logo reference. The dog is a small Shih Tzu with white and golden-brown fur and dark round eyes. BEFORE grooming: the dog's fur is very long, shaggy, tangled and matted in clumps, dirty and dull, hair falling over its eyes, a messy little face with tear stains. The woman holds the dog up close to the camera at chest height, the dog's funny messy face big and centered in the upper-middle of the frame looking straight at the camera, the woman beside it with a surprised, amused expression, eyebrows raised, mouth slightly open. Medium close-up. Leave clear space at the top of the frame. Do not add any logo, emblem, sign, letters, words or text anywhere except the one PetColinas logo described. No watermark."
+      "prompt": "Photorealistic vertical 9:16 photo, looks like a real smartphone video frame, natural skin texture, no AI gloss. The woman is EXACTLY the same woman as in the FIRST reference image (keep her exact face, skin tone, small nose ring, smile and clear round transparent glasses): a Dominican veterinarian in her late 20s with wavy shoulder-length copper-auburn hair, wearing a clean white veterinary lab coat over a plain white t-shirt. On the left chest of the lab coat there is ONE small round embroidered PetColinas logo, exactly the logo of the logo reference image (black and tan dog with an orange cat inside a blue circle, the word PetColinas under it in orange and dark blue). The patient is a small fluffy cream-and-white puppy with dark round eyes, the same puppy in every scene. Setting: the real Petcolinas consulting room: stainless steel exam table, white cabinets with frosted glass doors, white walls with small colorful pop-art animal posters, light grey ceramic floor, cool white LED light. Simple, tidy, real neighborhood clinic in Santo Domingo. Medium shot. She stands behind the steel exam table with the puppy sitting on it, one hand gently on the puppy, leaning slightly toward the camera with a curious, playful half-smile and raised eyebrows, as if about to tell a secret. Leave clear empty wall space in the top third of the frame. Do not add any other logo, emblem, sign, letters, words or text anywhere except the one PetColinas logo on her coat. No captions, no watermark."
     },
     {
-      "name": "f2_bano",
+      "name": "p2_vacuna",
       "reference_images": [
-        "image_requests/output/20261218-grooming-frames/f1_antes.png",
-        "assets/petcolinas_reference/grooming_bath_action.jpg"
-      ],
-      "prompt": "Photorealistic vertical 9:16 smartphone photo, close-up, inside the same small real pet grooming salon, white tiles, cold white LED light. Use the FIRST image only as the reference for the dog: The dog is a small Shih Tzu with white and golden-brown fur and dark round eyes. It is EXACTLY the same dog as in the first image, still with long tangled wet fur. The dog stands in a white grooming bathtub covered in thick white shampoo foam, water from a hand shower spraying, the dog's face visible and cute with foam on its head. Only the groomer's forearms and hands in blue nitrile gloves are visible massaging the shampoo; no face, no torso, no shirt visible. Do not add any logo, emblem, sign, letters, words or text anywhere except the one PetColinas logo described. No watermark."
-    },
-    {
-      "name": "f3_corte",
-      "reference_images": [
-        "image_requests/output/20261218-grooming-frames/f1_antes.png",
-        "assets/petcolinas_reference/grooming_table.jpg"
-      ],
-      "prompt": "Photorealistic vertical 9:16 smartphone photo, natural and candid, like a real Instagram reel frame, shot inside a small real pet grooming salon in Santo Domingo: white walls, light ceramic floor, cold white LED light, black grooming table with a metal arm, a yellow towel, a yellow pet dryer. Simple, tidy neighborhood salon, NOT a luxury spa. Use the FIRST image only as the reference for the dog: The dog is a small Shih Tzu with white and golden-brown fur and dark round eyes. It is EXACTLY the same dog as in the first image, now clean, dry and fluffy, standing calmly on the black grooming table, halfway through the haircut: the body already trimmed short and neat, cut fur clumps lying on the table. Only the groomer's hands are visible, one holding stainless grooming scissors trimming the fur around the face, the other gently holding the chin; no face, no torso, no shirt visible. Close-up on the dog. Do not add any logo, emblem, sign, letters, words or text anywhere except the one PetColinas logo described. No watermark."
-    },
-    {
-      "name": "f4_despues",
-      "reference_images": [
-        "image_requests/output/20261218-antipara-logo-frames/s3L.png",
-        "image_requests/output/20261218-grooming-frames/f1_antes.png",
+        "image_requests/output/20261227-plan-frames/p1_hook.png",
+        "image_requests/output/20261218-reelvet-frames/s1_hook.png",
         "assets/logo_petcolinas.png",
-        "assets/petcolinas_reference/grooming_table.jpg"
+        "assets/petcolinas_reference/vet_exam_2.jpg"
       ],
-      "prompt": "Photorealistic vertical 9:16 smartphone photo, natural and candid, like a real Instagram reel frame, shot inside a small real pet grooming salon in Santo Domingo: white walls, light ceramic floor, cold white LED light, black grooming table with a metal arm, a yellow towel, a yellow pet dryer. Simple, tidy neighborhood salon, NOT a luxury spa. The woman is EXACTLY the same woman as in the FIRST reference image: same face, same long straight black hair with middle part, same small gold hoop earrings, same smile, same white polo shirt with the round PetColinas logo (black dog and orange cat, word PetColinas under it) embroidered on the left chest exactly as in the first image and the logo reference. The dog is EXACTLY the same Shih Tzu as in the SECOND image (same white and golden-brown color pattern, same eyes), but AFTER professional grooming: clean, bright, fluffy, a short neat teddy-bear puppy cut, round fluffy face, clean eyes, a small pink bow on its head. The woman holds the dog up next to her face, both looking at the camera, she smiles widely, proud and amazed; the dog looks happy with its tongue slightly out. Medium close-up, the dog's face big and clear. Do not add any logo, emblem, sign, letters, words or text anywhere except the one PetColinas logo described. No watermark."
+      "prompt": "Photorealistic vertical 9:16 photo, looks like a real smartphone video frame, natural skin texture, no AI gloss. The woman is EXACTLY the same woman as in the FIRST reference image (keep her exact face, skin tone, small nose ring, smile and clear round transparent glasses): a Dominican veterinarian in her late 20s with wavy shoulder-length copper-auburn hair, wearing a clean white veterinary lab coat over a plain white t-shirt. On the left chest of the lab coat there is ONE small round embroidered PetColinas logo, exactly the logo of the logo reference image (black and tan dog with an orange cat inside a blue circle, the word PetColinas under it in orange and dark blue). The patient is a small fluffy cream-and-white puppy with dark round eyes, the same puppy in every scene. Setting: the real Petcolinas consulting room: stainless steel exam table, white cabinets with frosted glass doors, white walls with small colorful pop-art animal posters, light grey ceramic floor, cool white LED light. Simple, tidy, real neighborhood clinic in Santo Domingo. Medium close shot. She holds a small vaccine syringe with a capped needle in one gloved hand and gently pinches the loose skin on the back of the puppy's neck with the other, the puppy calm on the steel table; she glances at the camera, calm and reassuring. Blue nitrile gloves. Do not add any other logo, emblem, sign, letters, words or text anywhere except the one PetColinas logo on her coat. No captions, no watermark."
     },
     {
-      "name": "f5_cta",
+      "name": "p3_chequeo",
       "reference_images": [
-        "image_requests/output/20261218-antipara-logo-frames/s3L.png",
-        "image_requests/output/20261218-grooming-frames/f4_despues.png",
-        "assets/logo_petcolinas.png"
+        "image_requests/output/20261227-plan-frames/p1_hook.png",
+        "image_requests/output/20261218-reelvet-frames/s1_hook.png",
+        "assets/logo_petcolinas.png",
+        "assets/petcolinas_reference/vet_exam_2.jpg"
       ],
-      "prompt": "Photorealistic vertical 9:16 smartphone photo, natural and candid, at the reception counter of a small real pet shop in Santo Domingo with white shelves of pet products and mint green walls, cold white LED light. The woman is EXACTLY the same woman as in the FIRST reference image: same face, same long straight black hair with middle part, same small gold hoop earrings, same smile, same white polo shirt with the round PetColinas logo (black dog and orange cat, word PetColinas under it) embroidered on the left chest exactly as in the first image and the logo reference. Beside her on the counter sits EXACTLY the same freshly groomed Shih Tzu with the pink bow from the SECOND image. She holds her smartphone in one hand, screen turned toward the camera (screen blank, no text), smiling warmly at the camera. Medium shot. Background products blurred, with no readable brand names. Do not add any logo, emblem, sign, letters, words or text anywhere except the one PetColinas logo described. No watermark."
+      "prompt": "Photorealistic vertical 9:16 photo, looks like a real smartphone video frame, natural skin texture, no AI gloss. The woman is EXACTLY the same woman as in the FIRST reference image (keep her exact face, skin tone, small nose ring, smile and clear round transparent glasses): a Dominican veterinarian in her late 20s with wavy shoulder-length copper-auburn hair, wearing a clean white veterinary lab coat over a plain white t-shirt. On the left chest of the lab coat there is ONE small round embroidered PetColinas logo, exactly the logo of the logo reference image (black and tan dog with an orange cat inside a blue circle, the word PetColinas under it in orange and dark blue). The patient is a small fluffy cream-and-white puppy with dark round eyes, the same puppy in every scene. Setting: the real Petcolinas consulting room: stainless steel exam table, white cabinets with frosted glass doors, white walls with small colorful pop-art animal posters, light grey ceramic floor, cool white LED light. Simple, tidy, real neighborhood clinic in Santo Domingo. Medium close shot. She listens to the puppy's chest with a stethoscope while the puppy stands on the steel exam table; on the table beside the puppy there is a small plain white tablet dewormer on a paper towel. She looks at the camera with a kind smile. Do not add any other logo, emblem, sign, letters, words or text anywhere except the one PetColinas logo on her coat. No captions, no watermark."
+    },
+    {
+      "name": "p4_laboratorio",
+      "reference_images": [
+        "image_requests/output/20261227-plan-frames/p1_hook.png",
+        "image_requests/output/20261218-reelvet-frames/s1_hook.png",
+        "assets/logo_petcolinas.png",
+        "assets/petcolinas_reference/vet_exam_2.jpg"
+      ],
+      "prompt": "Photorealistic vertical 9:16 photo, looks like a real smartphone video frame, natural skin texture, no AI gloss. The woman is EXACTLY the same woman as in the FIRST reference image (keep her exact face, skin tone, small nose ring, smile and clear round transparent glasses): a Dominican veterinarian in her late 20s with wavy shoulder-length copper-auburn hair, wearing a clean white veterinary lab coat over a plain white t-shirt. On the left chest of the lab coat there is ONE small round embroidered PetColinas logo, exactly the logo of the logo reference image (black and tan dog with an orange cat inside a blue circle, the word PetColinas under it in orange and dark blue). Setting: the real Petcolinas consulting room: stainless steel exam table, white cabinets with frosted glass doors, white walls with small colorful pop-art animal posters, light grey ceramic floor, cool white LED light. Simple, tidy, real neighborhood clinic in Santo Domingo. Medium close shot at the white counter of the consulting room. She holds up a small purple-cap blood collection tube at eye level, looking at it, beside a compact white laboratory blood analyzer and a microscope on the counter. The puppy is not in this shot. Blue nitrile gloves. Focused, professional expression. Do not add any other logo, emblem, sign, letters, words or text anywhere except the one PetColinas logo on her coat. No captions, no watermark."
+    },
+    {
+      "name": "p5_gato",
+      "reference_images": [
+        "image_requests/output/20261227-plan-frames/p1_hook.png",
+        "image_requests/output/20261218-reelvet-frames/s1_hook.png",
+        "assets/logo_petcolinas.png",
+        "assets/petcolinas_reference/vet_exam_2.jpg"
+      ],
+      "prompt": "Photorealistic vertical 9:16 photo, looks like a real smartphone video frame, natural skin texture, no AI gloss. The woman is EXACTLY the same woman as in the FIRST reference image (keep her exact face, skin tone, small nose ring, smile and clear round transparent glasses): a Dominican veterinarian in her late 20s with wavy shoulder-length copper-auburn hair, wearing a clean white veterinary lab coat over a plain white t-shirt. On the left chest of the lab coat there is ONE small round embroidered PetColinas logo, exactly the logo of the logo reference image (black and tan dog with an orange cat inside a blue circle, the word PetColinas under it in orange and dark blue). Setting: the real Petcolinas consulting room: stainless steel exam table, white cabinets with frosted glass doors, white walls with small colorful pop-art animal posters, light grey ceramic floor, cool white LED light. Simple, tidy, real neighborhood clinic in Santo Domingo. Medium shot. She holds a calm grey tabby cat with green eyes in her arms against her chest, the cat looking at the camera; she smiles warmly at the camera. The logo on her coat stays visible above the cat. Do not add any other logo, emblem, sign, letters, words or text anywhere except the one PetColinas logo on her coat. No captions, no watermark."
+    },
+    {
+      "name": "p6_cierre",
+      "reference_images": [
+        "image_requests/output/20261227-plan-frames/p1_hook.png",
+        "image_requests/output/20261218-reelvet-frames/s1_hook.png",
+        "assets/logo_petcolinas.png",
+        "assets/petcolinas_reference/vet_exam_2.jpg",
+        "image_requests/output/20261227-plan-frames/p2_vacuna.png"
+      ],
+      "prompt": "Photorealistic vertical 9:16 photo, looks like a real smartphone video frame, natural skin texture, no AI gloss. The woman is EXACTLY the same woman as in the FIRST reference image (keep her exact face, skin tone, small nose ring, smile and clear round transparent glasses): a Dominican veterinarian in her late 20s with wavy shoulder-length copper-auburn hair, wearing a clean white veterinary lab coat over a plain white t-shirt. On the left chest of the lab coat there is ONE small round embroidered PetColinas logo, exactly the logo of the logo reference image (black and tan dog with an orange cat inside a blue circle, the word PetColinas under it in orange and dark blue). The patient is a small fluffy cream-and-white puppy with dark round eyes, the same puppy in every scene. Setting: the real Petcolinas consulting room: stainless steel exam table, white cabinets with frosted glass doors, white walls with small colorful pop-art animal posters, light grey ceramic floor, cool white LED light. Simple, tidy, real neighborhood clinic in Santo Domingo. Medium shot. She stands behind the steel table with the puppy sitting on it and holds a smartphone in her other hand, showing the screen toward the camera (screen blank white), smiling warmly and inviting. Leave clear empty space in the bottom third of the frame. Do not add any other logo, emblem, sign, letters, words or text anywhere except the one PetColinas logo on her coat. No captions, no watermark."
     }
   ]
 }

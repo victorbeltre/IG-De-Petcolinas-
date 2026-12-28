@@ -1,0 +1,21 @@
+{
+ "id": "toby-petcalm-20261228-llamadas",
+ "status": "done",
+ "lines": [
+  {
+   "i": 0,
+   "file": "line_00.wav",
+   "model": "gemini-3.8-flash-tts"
+  },
+  {
+   "i": 1,
+   "file": "line_01.wav",
+   "model": "gemini-3.8-flash-tts"
+  },
+  {
+   "i": 2,
+   "file": "line_02.wav",
+   "model": "gemini-3.8-flash-tts"
+  }
+ ]
+}

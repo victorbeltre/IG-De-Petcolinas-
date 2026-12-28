@@ -1,0 +1,33 @@
+{
+  "id": "toby-petcalm-20261228-clips",
+  "engine": "veo",
+  "aspect": "9:16",
+  "items": {
+    "c1_cama": {
+      "status": "done",
+      "model": "gemini-omni-1.1-flash",
+      "file": "c1_cama.mp4"
+    },
+    "c2_mama": {
+      "status": "done",
+      "model": "gemini-omni-1.1-flash",
+      "file": "c2_mama.mp4"
+    },
+    "c3_masticable": {
+      "status": "done",
+      "model": "gemini-omni-1.1-flash",
+      "file": "c3_masticable.mp4"
+    },
+    "c4_duerme": {
+      "status": "done",
+      "model": "gemini-omni-1.1-flash",
+      "file": "c4_duerme.mp4"
+    }
+  },
+  "status": "done",
+  "modelos_video_disponibles": [
+    "gemini-omni-flash-preview",
+    "gemini-omni-1.1-flash",
+    "gemini-omni-1.2-flash"
+  ]
+}

@@ -1,37 +1,27 @@
 {
-  "id": "20261227-plan-clips",
-  "engine": "veo",
-  "aspect": "9:16",
-  "items": [
-    {
-      "name": "c1_hook",
-      "first_frame": "image_requests/output/20261227-plan-frames/p1_hook.png",
-      "prompt": "Photorealistic handheld smartphone video, natural motion, real small veterinary clinic consulting room in Santo Domingo, cool white LED light. The woman stays EXACTLY the same person as in the starting image for the whole clip: same face, same copper-auburn wavy hair, same clear round glasses, same nose ring, same white lab coat. The round PetColinas logo on her lab coat stays exactly as in the starting image, sharp and unchanged; do not add any other logo, emblem, sign, letters or text anywhere. She speaks Spanish with a warm, friendly Dominican Caribbean accent, at a natural relaxed pace, clear diction, lips in sync. Audio: only her voice and soft room tone, no music. No subtitles, no on-screen text. She leans slightly toward the camera with a playful, curious half-smile, one hand gently stroking the puppy, and says: \"¿Y si te digo que puedes cuidar la salud de tu mascota todo el año... con un solo pago?\" The puppy looks up at her."
-    },
-    {
-      "name": "c2_vacuna",
-      "first_frame": "image_requests/output/20261227-plan-frames/p2_vacuna.png",
-      "prompt": "Photorealistic handheld smartphone video, natural motion, real small veterinary clinic consulting room in Santo Domingo, cool white LED light. The woman stays EXACTLY the same person as in the starting image for the whole clip: same face, same copper-auburn wavy hair, same clear round glasses, same nose ring, same white lab coat. The round PetColinas logo on her lab coat stays exactly as in the starting image, sharp and unchanged; do not add any other logo, emblem, sign, letters or text anywhere. She speaks Spanish with a warm, friendly Dominican Caribbean accent, at a natural relaxed pace, clear diction, lips in sync. Audio: only her voice and soft room tone, no music. No subtitles, no on-screen text. She calmly holds the capped syringe, gently pets the calm puppy, looks into the camera and says: \"Incluye sus vacunas del año: lo protegen del parvovirus, que da vómitos y diarrea con sangre, y de la rabia, que es mortal.\" The puppy stays calm."
-    },
-    {
-      "name": "c3_chequeo",
-      "first_frame": "image_requests/output/20261227-plan-frames/p3_chequeo.png",
-      "prompt": "Photorealistic handheld smartphone video, natural motion, real small veterinary clinic consulting room in Santo Domingo, cool white LED light. The woman stays EXACTLY the same person as in the starting image for the whole clip: same face, same copper-auburn wavy hair, same clear round glasses, same nose ring, same white lab coat. The round PetColinas logo on her lab coat stays exactly as in the starting image, sharp and unchanged; do not add any other logo, emblem, sign, letters or text anywhere. She speaks Spanish with a warm, friendly Dominican Caribbean accent, at a natural relaxed pace, clear diction, lips in sync. Audio: only her voice and soft room tone, no music. No subtitles, no on-screen text. She listens to the puppy's chest with the stethoscope for a moment, then looks at the camera with a kind smile and says: \"Dos consultas de control y cuatro desparasitaciones contra las lombrices, que le causan diarrea y le hacen perder peso.\" The puppy wags its tail."
-    },
-    {
-      "name": "c4_laboratorio",
-      "first_frame": "image_requests/output/20261227-plan-frames/p4_laboratorio.png",
-      "prompt": "Photorealistic handheld smartphone video, natural motion, real small veterinary clinic consulting room in Santo Domingo, cool white LED light. The woman stays EXACTLY the same person as in the starting image for the whole clip: same face, same copper-auburn wavy hair, same clear round glasses, same nose ring, same white lab coat. The round PetColinas logo on her lab coat stays exactly as in the starting image, sharp and unchanged; do not add any other logo, emblem, sign, letters or text anywhere. She speaks Spanish with a warm, friendly Dominican Caribbean accent, at a natural relaxed pace, clear diction, lips in sync. Audio: only her voice and soft room tone, no music. No subtitles, no on-screen text. She gently tilts the blood tube, then turns to the camera and says: \"Y sus análisis: un hemograma, que revisa en la sangre si hay anemia o infección, y un coprológico, que busca parásitos en las heces.\""
-    },
-    {
-      "name": "c5_gato",
-      "first_frame": "image_requests/output/20261227-plan-frames/p5_gato.png",
-      "prompt": "Photorealistic handheld smartphone video, natural motion, real small veterinary clinic consulting room in Santo Domingo, cool white LED light. The woman stays EXACTLY the same person as in the starting image for the whole clip: same face, same copper-auburn wavy hair, same clear round glasses, same nose ring, same white lab coat. The round PetColinas logo on her lab coat stays exactly as in the starting image, sharp and unchanged; do not add any other logo, emblem, sign, letters or text anywhere. She speaks Spanish with a warm, friendly Dominican Caribbean accent, at a natural relaxed pace, clear diction, lips in sync. Audio: only her voice and soft room tone, no music. No subtitles, no on-screen text. She holds the calm cat, gently strokes its head, smiles at the camera and says: \"¿Tienes gato? También tiene su plan. Y pagando el año completo de una vez, te ahorras hasta mil seiscientos pesos.\" The cat blinks slowly."
-    },
-    {
-      "name": "c6_cta",
-      "first_frame": "image_requests/output/20261227-plan-frames/p6_cierre.png",
-      "prompt": "Photorealistic handheld smartphone video, natural motion, real small veterinary clinic consulting room in Santo Domingo, cool white LED light. The woman stays EXACTLY the same person as in the starting image for the whole clip: same face, same copper-auburn wavy hair, same clear round glasses, same nose ring, same white lab coat. The round PetColinas logo on her lab coat stays exactly as in the starting image, sharp and unchanged; do not add any other logo, emblem, sign, letters or text anywhere. She speaks Spanish with a warm, friendly Dominican Caribbean accent, at a natural relaxed pace, clear diction, lips in sync. Audio: only her voice and soft room tone, no music. No subtitles, no on-screen text. She shows the phone toward the camera, smiling warmly, and says: \"Escríbenos por WhatsApp y empieza hoy su plan. ¡Te esperamos en Petcolinas, en Plaza Las Colinas!\" The puppy wags its tail happily."
-    }
-  ]
+ "id": "toby-petcalm-20261228-clips",
+ "engine": "veo",
+ "aspect": "9:16",
+ "items": [
+  {
+   "name": "c1_cama",
+   "first_frame": "image_requests/output/toby-petcalm-20261228-escenas1/cama.png",
+   "prompt": "Hand-painted 2D animated film. Keep exactly the painted gouache style, colours, lighting mood and the very same dog of the starting image during the whole clip: same face, same markings, same ears, same teal collar. One single continuous shot, no cuts, no zoom jumps. Smooth, expressive, natural character animation. No text, no letters, no numbers, no logos, no new characters, no extra animals. The camera pushes in very slowly toward the dog. The frightened dog stays lying under the bed in the same place, trembling all the time with small fast shivers. His big eyes dart to the left, to the right and up toward the noise, he blinks twice, his eyebrows move, his ears flinch back with every explosion and he breathes fast. Around second 6 a very big explosion makes him lower his chin and tuck his nose between his paws, eyes still wide open looking at the viewer. Outside the window big fireworks burst, bloom and fade one after another in gold, magenta and teal, and every burst throws pulsing coloured light on the floor, on the quilt and on the dog's fur. The edge of the quilt sways a little. He never opens his mouth wide, never stands up and never leaves. Audio: muffled distant firework booms and crackles and a soft quiet dog whimper. No music, no voices."
+  },
+  {
+   "name": "c2_mama",
+   "first_frame": "image_requests/output/toby-petcalm-20261228-escenas1/mama_ventana.png",
+   "prompt": "Hand-painted 2D animated film. Keep exactly the painted gouache style, colours, lighting mood and the very same dog of the starting image during the whole clip: same face, same markings, same ears, same teal collar. One single continuous shot, no cuts, no zoom jumps. Smooth, expressive, natural character animation. No text, no letters, no numbers, no logos, no new characters, no extra animals. The woman stays exactly the same woman as in the starting image: same face, same long curly hair, same gold hoop earrings, same coral dress. During the first three seconds she closes the window and pulls the white curtains completely shut; the fireworks disappear behind the curtains and the room becomes calmer and warmer, lit by the bedside lamp. Then she turns around, lowers herself and sits down on the floor beside the bed, close to the dog but without touching him and without pulling him, looks at him with a tender smile and rests her open hand on the floor. The dog stays under the bed the whole time, follows her with his eyes, then his ears relax and he rests his chin calmly on his paws. The camera is almost still. Audio: firework booms that become muffled when the window closes, soft fabric rustle. No music, no voices."
+  },
+  {
+   "name": "c3_masticable",
+   "first_frame": "image_requests/output/toby-petcalm-20261228-escenas1/rincon.png",
+   "prompt": "Hand-painted 2D animated film. Keep exactly the painted gouache style, colours, lighting mood and the very same dog of the starting image during the whole clip: same face, same markings, same ears, same teal collar. One single continuous shot, no cuts, no zoom jumps. Smooth, expressive, natural character animation. No text, no letters, no numbers, no logos, no new characters, no extra animals. The hand slowly brings the small round brown chew treat down to the dog's nose. The dog sniffs it twice, his nose twitching, then gently takes the chew from the fingers with his mouth and the hand moves back out of the picture to the right. He chews happily with his mouth closed for a few seconds, licks his lips once and looks at the viewer with a calm, content smile. His tail wags from side to side on the cushion, his ears bounce softly and the round golden tag swings and glints. The small string lights twinkle. He stays sitting on the cushion the whole time. The camera is almost still. The golden tag stays blank. Audio: soft sniffing, gentle chewing, a tiny metal jingle. No music, no voices."
+  },
+  {
+   "name": "c4_duerme",
+   "first_frame": "image_requests/output/toby-petcalm-20261228-escenas1/duerme.png",
+   "prompt": "Hand-painted 2D animated film. Keep exactly the painted gouache style, colours, lighting mood and the very same dog of the starting image during the whole clip: same face, same markings, same ears, same teal collar. One single continuous shot, no cuts, no zoom jumps. Smooth, expressive, natural character animation. No text, no letters, no numbers, no logos, no new characters, no extra animals. The dog sleeps deeply during the whole clip and his eyes stay closed all the time. His side rises and falls with slow deep breaths, one ear twitches softly, the tip of his tail moves a little, his nose twitches as if dreaming. Around second 5 a soft coloured glow gets brighter behind the closed curtains: he only sighs, snuggles his chin deeper into his paws and keeps sleeping with a small smile. The string lights twinkle gently, and behind the white curtains very soft blurred pink, blue and golden light from faraway fireworks pulses slowly. The camera is completely still. Audio: slow peaceful dog breathing and very distant muffled firework booms. No music, no voices."
+  }
+ ]
 }

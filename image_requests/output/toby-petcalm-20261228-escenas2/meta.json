@@ -1,0 +1,77 @@
+{
+  "id": "toby-petcalm-20261228-escenas2",
+  "mode": "lote",
+  "model": "standard",
+  "aspect": "9:16",
+  "reference_images": [],
+  "items": [
+    {
+      "name": "sofa",
+      "reference_images": [
+        "image_requests/output/toby-petcalm-20261228-escenas1/plato.png"
+      ],
+      "prompt": "Hand-painted 2D animated-film illustration, rich gouache and digital brush texture with visible painterly brushstrokes, soft rim lighting, deep cinematic colour, storybook feeling, clean readable shapes, NOT 3D, NOT photorealistic, NOT flat vector. Original character design. Vertical 9:16 composition. Same Dominican living room and painting style as the reference image, NO dog and NO people. View of an old mustard-yellow sofa seen from the front with one cushion fallen on the floor, a dark gap under the sofa, a knitted throw, a side table with a radio, family picture frames (faces not visible) on the mint-green wall. Evenly lit so that every detail is readable. No text, no letters, no numbers, no logos, no signs, no watermark, no frame, no border. "
+    },
+    {
+      "name": "cocina",
+      "reference_images": [
+        "image_requests/output/toby-petcalm-20261228-escenas1/plato.png"
+      ],
+      "prompt": "Hand-painted 2D animated-film illustration, rich gouache and digital brush texture with visible painterly brushstrokes, soft rim lighting, deep cinematic colour, storybook feeling, clean readable shapes, NOT 3D, NOT photorealistic, NOT flat vector. Original character design. Vertical 9:16 composition. Same Dominican house and painting style as the reference image, NO dog and NO people. Small kitchen seen from a low angle: a wooden dining table with a long tablecloth, dark space under the table between the chair legs, a fridge with magnets, hanging pots, plantains in a basket. Evenly lit so that every detail is readable. No text, no letters, no numbers, no logos, no signs, no watermark, no frame, no border. "
+    },
+    {
+      "name": "closet",
+      "reference_images": [
+        "image_requests/output/toby-petcalm-20261228-escenas1/cama.png"
+      ],
+      "prompt": "Hand-painted 2D animated-film illustration, rich gouache and digital brush texture with visible painterly brushstrokes, soft rim lighting, deep cinematic colour, storybook feeling, clean readable shapes, NOT 3D, NOT photorealistic, NOT flat vector. Original character design. Vertical 9:16 composition. Same house and painting style as the reference image, NO dog and NO people. An open wooden wardrobe full of hanging clothes and stacked boxes, shoes on the floor, a laundry basket with a towel hanging out, dark gaps between the clothes. Evenly lit so that every detail is readable. No text, no letters, no numbers, no logos, no signs, no watermark, no frame, no border. "
+    },
+    {
+      "name": "piernas",
+      "reference_images": [
+        "image_requests/output/toby-petcalm-20261228-hojas/familia_hoja.png"
+      ],
+      "prompt": "Hand-painted 2D animated-film illustration, rich gouache and digital brush texture with visible painterly brushstrokes, soft rim lighting, deep cinematic colour, storybook feeling, clean readable shapes, NOT 3D, NOT photorealistic, NOT flat vector. Original character design. Vertical 9:16 composition. Same painting style as the reference image. Only the lower legs of the girl of the reference image, from the knees down, seen from the front at floor level: yellow pajama trousers with small white stars and lilac slippers, standing still, both feet flat and slightly apart with a clear gap between the two legs, centred, large in frame, on a perfectly flat, uniform, pure bright green background (#00FF00), no shadow on the background, no green light on the subject, crisp clean edges. No text, no letters, no numbers, no logos, no signs, no watermark, no frame, no border. "
+    },
+    {
+      "name": "nina_asoma",
+      "reference_images": [
+        "image_requests/output/toby-petcalm-20261228-hojas/familia_hoja.png"
+      ],
+      "prompt": "Hand-painted 2D animated-film illustration, rich gouache and digital brush texture with visible painterly brushstrokes, soft rim lighting, deep cinematic colour, storybook feeling, clean readable shapes, NOT 3D, NOT photorealistic, NOT flat vector. Original character design. Vertical 9:16 composition. The girl is EXACTLY the girl LUCIA of the reference image (two round curly afro puffs with teal bands, warm brown skin, big dark eyes, yellow pajamas with white stars). She is on her knees and elbows on the floor bending down to look under a bed, her head tilted sideways, facing the viewer, mouth a little open, surprised and tender expression, one hand flat on the floor, the other hand holding a small switched-on flashlight. Waist-up, whole head, both puffs and hands completely inside the picture with margin, on a perfectly flat, uniform, pure bright green background (#00FF00), no shadow on the background, no green light on the subject, crisp clean edges. No text, no letters, no numbers, no logos, no signs, no watermark, no frame, no border. "
+    },
+    {
+      "name": "toby_miedo",
+      "reference_images": [
+        "image_requests/output/toby-petcalm-20261228-hojas/toby_hoja.png"
+      ],
+      "prompt": "Hand-painted 2D animated-film illustration, rich gouache and digital brush texture with visible painterly brushstrokes, soft rim lighting, deep cinematic colour, storybook feeling, clean readable shapes, NOT 3D, NOT photorealistic, NOT flat vector. Original character design. Vertical 9:16 composition. The dog is EXACTLY the dog TOBY of the model-sheet reference image: same caramel fur, same cream blaze and muzzle, same two chocolate-brown ears, same single dark brown patch around the eye on the right side of his face as seen in the sheet, same amber eyes, same plain teal collar; same painting style as the reference. TOBY sits facing the viewer in a slight three-quarter view, full body inside the picture with margin, frightened: ears pulled halfway back, eyebrows raised, wide eyes, mouth open panting with the tongue slightly out, shoulders tense, tail tucked. Large in frame, centred, on a perfectly flat, uniform, pure bright green background (#00FF00), no shadow on the background, no green light on the subject, crisp clean edges. No text, no letters, no numbers, no logos, no signs, no watermark, no frame, no border. "
+    },
+    {
+      "name": "abc",
+      "reference_images": [
+        "image_requests/output/toby-petcalm-20261228-hojas/toby_hoja.png"
+      ],
+      "prompt": "Hand-painted 2D animated-film illustration, rich gouache and digital brush texture with visible painterly brushstrokes, soft rim lighting, deep cinematic colour, storybook feeling, clean readable shapes, NOT 3D, NOT photorealistic, NOT flat vector. Original character design. Vertical 9:16 composition. The dog is EXACTLY the dog TOBY of the model-sheet reference image: same caramel fur, same cream blaze and muzzle, same two chocolate-brown ears, same single dark brown patch around the eye on the right side of his face as seen in the sheet, same amber eyes, same plain teal collar; same painting style as the reference. Three separate small vignettes of the same dog TOBY stacked vertically, one above the other, well separated, each complete and not touching the others or the borders: TOP: TOBY hiding under a small mustard and teal blanket, only his worried face and paws showing. MIDDLE: TOBY standing in profile barking upwards, mouth wide open. BOTTOM: TOBY lying on his back, belly up, completely relaxed and asleep with a goofy smile. All on a perfectly flat, uniform, pure bright green background (#00FF00), no shadow on the background, no green light on the subject, crisp clean edges. No text, no letters, no numbers, no logos, no signs, no watermark, no frame, no border. "
+    },
+    {
+      "name": "mesa",
+      "reference_images": [
+        "image_requests/output/toby-petcalm-20261228-escenas1/rincon.png"
+      ],
+      "prompt": "Hand-painted 2D animated-film illustration, rich gouache and digital brush texture with visible painterly brushstrokes, soft rim lighting, deep cinematic colour, storybook feeling, clean readable shapes, NOT 3D, NOT photorealistic, NOT flat vector. Original character design. Vertical 9:16 composition. Same painting style and warm lamp light as the reference image, NO dog and NO people. An empty wooden table top seen from the front filling the lower third of the picture, and behind it a very soft, blurred cosy room in lavender and warm cream tones with a few out-of-focus string lights. The centre is empty and clean, ready to place a product. No text, no letters, no numbers, no logos, no signs, no watermark, no frame, no border. "
+    }
+  ],
+  "files": [
+    "sofa.png",
+    "cocina.png",
+    "closet.png",
+    "piernas.png",
+    "nina_asoma.png",
+    "toby_miedo.png",
+    "abc.png",
+    "mesa.png"
+  ],
+  "errors": {},
+  "status": "done"
+}

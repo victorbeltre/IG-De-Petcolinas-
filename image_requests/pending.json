@@ -1,70 +1,20 @@
 {
-  "id": "20261227-plan-frames",
-  "type": "imagen",
-  "model": "standard",
-  "aspect": "9:16",
-  "reference_images": [],
-  "items": [
-    {
-      "name": "p1_hook",
-      "reference_images": [
-        "image_requests/output/20261218-reelvet-frames/s1_hook.png",
-        "assets/personal/nayla_ref_1.png",
-        "assets/logo_petcolinas.png",
-        "assets/petcolinas_reference/vet_exam_1.jpg"
-      ],
-      "prompt": "Photorealistic vertical 9:16 photo, looks like a real smartphone video frame, natural skin texture, no AI gloss. The woman is EXACTLY the same woman as in the FIRST reference image (keep her exact face, skin tone, small nose ring, smile and clear round transparent glasses): a Dominican veterinarian in her late 20s with wavy shoulder-length copper-auburn hair, wearing a clean white veterinary lab coat over a plain white t-shirt. On the left chest of the lab coat there is ONE small round embroidered PetColinas logo, exactly the logo of the logo reference image (black and tan dog with an orange cat inside a blue circle, the word PetColinas under it in orange and dark blue). The patient is a small fluffy cream-and-white puppy with dark round eyes, the same puppy in every scene. Setting: the real Petcolinas consulting room: stainless steel exam table, white cabinets with frosted glass doors, white walls with small colorful pop-art animal posters, light grey ceramic floor, cool white LED light. Simple, tidy, real neighborhood clinic in Santo Domingo. Medium shot. She stands behind the steel exam table with the puppy sitting on it, one hand gently on the puppy, leaning slightly toward the camera with a curious, playful half-smile and raised eyebrows, as if about to tell a secret. Leave clear empty wall space in the top third of the frame. Do not add any other logo, emblem, sign, letters, words or text anywhere except the one PetColinas logo on her coat. No captions, no watermark."
-    },
-    {
-      "name": "p2_vacuna",
-      "reference_images": [
-        "image_requests/output/20261227-plan-frames/p1_hook.png",
-        "image_requests/output/20261218-reelvet-frames/s1_hook.png",
-        "assets/logo_petcolinas.png",
-        "assets/petcolinas_reference/vet_exam_2.jpg"
-      ],
-      "prompt": "Photorealistic vertical 9:16 photo, looks like a real smartphone video frame, natural skin texture, no AI gloss. The woman is EXACTLY the same woman as in the FIRST reference image (keep her exact face, skin tone, small nose ring, smile and clear round transparent glasses): a Dominican veterinarian in her late 20s with wavy shoulder-length copper-auburn hair, wearing a clean white veterinary lab coat over a plain white t-shirt. On the left chest of the lab coat there is ONE small round embroidered PetColinas logo, exactly the logo of the logo reference image (black and tan dog with an orange cat inside a blue circle, the word PetColinas under it in orange and dark blue). The patient is a small fluffy cream-and-white puppy with dark round eyes, the same puppy in every scene. Setting: the real Petcolinas consulting room: stainless steel exam table, white cabinets with frosted glass doors, white walls with small colorful pop-art animal posters, light grey ceramic floor, cool white LED light. Simple, tidy, real neighborhood clinic in Santo Domingo. Medium close shot. She holds a small vaccine syringe with a capped needle in one gloved hand and gently pinches the loose skin on the back of the puppy's neck with the other, the puppy calm on the steel table; she glances at the camera, calm and reassuring. Blue nitrile gloves. Do not add any other logo, emblem, sign, letters, words or text anywhere except the one PetColinas logo on her coat. No captions, no watermark."
-    },
-    {
-      "name": "p3_chequeo",
-      "reference_images": [
-        "image_requests/output/20261227-plan-frames/p1_hook.png",
-        "image_requests/output/20261218-reelvet-frames/s1_hook.png",
-        "assets/logo_petcolinas.png",
-        "assets/petcolinas_reference/vet_exam_2.jpg"
-      ],
-      "prompt": "Photorealistic vertical 9:16 photo, looks like a real smartphone video frame, natural skin texture, no AI gloss. The woman is EXACTLY the same woman as in the FIRST reference image (keep her exact face, skin tone, small nose ring, smile and clear round transparent glasses): a Dominican veterinarian in her late 20s with wavy shoulder-length copper-auburn hair, wearing a clean white veterinary lab coat over a plain white t-shirt. On the left chest of the lab coat there is ONE small round embroidered PetColinas logo, exactly the logo of the logo reference image (black and tan dog with an orange cat inside a blue circle, the word PetColinas under it in orange and dark blue). The patient is a small fluffy cream-and-white puppy with dark round eyes, the same puppy in every scene. Setting: the real Petcolinas consulting room: stainless steel exam table, white cabinets with frosted glass doors, white walls with small colorful pop-art animal posters, light grey ceramic floor, cool white LED light. Simple, tidy, real neighborhood clinic in Santo Domingo. Medium close shot. She listens to the puppy's chest with a stethoscope while the puppy stands on the steel exam table; on the table beside the puppy there is a small plain white tablet dewormer on a paper towel. She looks at the camera with a kind smile. Do not add any other logo, emblem, sign, letters, words or text anywhere except the one PetColinas logo on her coat. No captions, no watermark."
-    },
-    {
-      "name": "p4_laboratorio",
-      "reference_images": [
-        "image_requests/output/20261227-plan-frames/p1_hook.png",
-        "image_requests/output/20261218-reelvet-frames/s1_hook.png",
-        "assets/logo_petcolinas.png",
-        "assets/petcolinas_reference/vet_exam_2.jpg"
-      ],
-      "prompt": "Photorealistic vertical 9:16 photo, looks like a real smartphone video frame, natural skin texture, no AI gloss. The woman is EXACTLY the same woman as in the FIRST reference image (keep her exact face, skin tone, small nose ring, smile and clear round transparent glasses): a Dominican veterinarian in her late 20s with wavy shoulder-length copper-auburn hair, wearing a clean white veterinary lab coat over a plain white t-shirt. On the left chest of the lab coat there is ONE small round embroidered PetColinas logo, exactly the logo of the logo reference image (black and tan dog with an orange cat inside a blue circle, the word PetColinas under it in orange and dark blue). Setting: the real Petcolinas consulting room: stainless steel exam table, white cabinets with frosted glass doors, white walls with small colorful pop-art animal posters, light grey ceramic floor, cool white LED light. Simple, tidy, real neighborhood clinic in Santo Domingo. Medium close shot at the white counter of the consulting room. She holds up a small purple-cap blood collection tube at eye level, looking at it, beside a compact white laboratory blood analyzer and a microscope on the counter. The puppy is not in this shot. Blue nitrile gloves. Focused, professional expression. Do not add any other logo, emblem, sign, letters, words or text anywhere except the one PetColinas logo on her coat. No captions, no watermark."
-    },
-    {
-      "name": "p5_gato",
-      "reference_images": [
-        "image_requests/output/20261227-plan-frames/p1_hook.png",
-        "image_requests/output/20261218-reelvet-frames/s1_hook.png",
-        "assets/logo_petcolinas.png",
-        "assets/petcolinas_reference/vet_exam_2.jpg"
-      ],
-      "prompt": "Photorealistic vertical 9:16 photo, looks like a real smartphone video frame, natural skin texture, no AI gloss. The woman is EXACTLY the same woman as in the FIRST reference image (keep her exact face, skin tone, small nose ring, smile and clear round transparent glasses): a Dominican veterinarian in her late 20s with wavy shoulder-length copper-auburn hair, wearing a clean white veterinary lab coat over a plain white t-shirt. On the left chest of the lab coat there is ONE small round embroidered PetColinas logo, exactly the logo of the logo reference image (black and tan dog with an orange cat inside a blue circle, the word PetColinas under it in orange and dark blue). Setting: the real Petcolinas consulting room: stainless steel exam table, white cabinets with frosted glass doors, white walls with small colorful pop-art animal posters, light grey ceramic floor, cool white LED light. Simple, tidy, real neighborhood clinic in Santo Domingo. Medium shot. She holds a calm grey tabby cat with green eyes in her arms against her chest, the cat looking at the camera; she smiles warmly at the camera. The logo on her coat stays visible above the cat. Do not add any other logo, emblem, sign, letters, words or text anywhere except the one PetColinas logo on her coat. No captions, no watermark."
-    },
-    {
-      "name": "p6_cierre",
-      "reference_images": [
-        "image_requests/output/20261227-plan-frames/p1_hook.png",
-        "image_requests/output/20261218-reelvet-frames/s1_hook.png",
-        "assets/logo_petcolinas.png",
-        "assets/petcolinas_reference/vet_exam_2.jpg",
-        "image_requests/output/20261227-plan-frames/p2_vacuna.png"
-      ],
-      "prompt": "Photorealistic vertical 9:16 photo, looks like a real smartphone video frame, natural skin texture, no AI gloss. The woman is EXACTLY the same woman as in the FIRST reference image (keep her exact face, skin tone, small nose ring, smile and clear round transparent glasses): a Dominican veterinarian in her late 20s with wavy shoulder-length copper-auburn hair, wearing a clean white veterinary lab coat over a plain white t-shirt. On the left chest of the lab coat there is ONE small round embroidered PetColinas logo, exactly the logo of the logo reference image (black and tan dog with an orange cat inside a blue circle, the word PetColinas under it in orange and dark blue). The patient is a small fluffy cream-and-white puppy with dark round eyes, the same puppy in every scene. Setting: the real Petcolinas consulting room: stainless steel exam table, white cabinets with frosted glass doors, white walls with small colorful pop-art animal posters, light grey ceramic floor, cool white LED light. Simple, tidy, real neighborhood clinic in Santo Domingo. Medium shot. She stands behind the steel table with the puppy sitting on it and holds a smartphone in her other hand, showing the screen toward the camera (screen blank white), smiling warmly and inviting. Leave clear empty space in the bottom third of the frame. Do not add any other logo, emblem, sign, letters, words or text anywhere except the one PetColinas logo on her coat. No captions, no watermark."
-    }
-  ]
+ "id": "toby-petcalm-20261228-hojas",
+ "type": "imagen",
+ "model": "standard",
+ "aspect": "16:9",
+ "reference_images": [],
+ "items": [
+  {
+   "name": "toby_hoja",
+   "prompt": "Hand-painted 2D animated-film illustration, rich gouache and digital brush texture with visible painterly brushstrokes, soft rim lighting, deep cinematic colour, storybook feeling, clean readable shapes, NOT 3D, NOT photorealistic, NOT flat vector. Original character design. TOBY is a small-medium mixed-breed Dominican family dog: short caramel-tan fur, cream-white muzzle, cream-white blaze between the eyes, cream chest and cream front paws, ONE darker chocolate-brown patch around the eye on the RIGHT side of the picture only, big round amber-brown eyes, black nose, the ear on the LEFT side of the picture is fully floppy, the ear on the RIGHT side of the picture stands half up with a folded tip, plain teal-blue collar. Character model sheet of TOBY on a plain light warm-grey background: four full-body views of exactly the same dog side by side, well separated: 1) sitting, facing the viewer, calm friendly face; 2) standing in three-quarter view, happy, tail up; 3) crouching low and frightened, ears pulled back, wide eyes; 4) curled up asleep with eyes closed. Same proportions, same markings, same teal collar in the four views. No text, no letters, no numbers, no logos, no signs, no watermark, no frame, no border. "
+  },
+  {
+   "name": "familia_hoja",
+   "reference_images": [
+    "image_requests/output/toby-petcalm-20261228-hojas/toby_hoja.png"
+   ],
+   "prompt": "Hand-painted 2D animated-film illustration, rich gouache and digital brush texture with visible painterly brushstrokes, soft rim lighting, deep cinematic colour, storybook feeling, clean readable shapes, NOT 3D, NOT photorealistic, NOT flat vector. Original character design. Same painting style as the reference image. Character model sheet of a Dominican family standing side by side, full body, facing the viewer, on a plain light warm-grey background, well separated: The FATHER is a Dominican man in his late 30s with brown skin, short black hair and a short neat beard, wearing a light-blue guayabera shirt and cream trousers. The MOTHER is a Dominican woman in her mid 30s with warm brown skin, long curly dark-brown hair, gold hoop earrings, wearing a simple coral-red knee-length dress. LUCIA is an 8-year-old Dominican girl with warm brown skin, two round curly afro puffs tied with teal bands, big dark eyes, wearing long yellow pajamas with small white stars and lilac slippers. Next to the girl sits the same dog as in the reference image. Friendly natural expressions, realistic human proportions slightly stylised. No text, no letters, no numbers, no logos, no signs, no watermark, no frame, no border. "
+  }
+ ]
 }

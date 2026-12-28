@@ -1,0 +1,26 @@
+{
+  "id": "toby-petcalm-20261228-hojas",
+  "mode": "lote",
+  "model": "standard",
+  "aspect": "16:9",
+  "reference_images": [],
+  "items": [
+    {
+      "name": "toby_hoja",
+      "prompt": "Hand-painted 2D animated-film illustration, rich gouache and digital brush texture with visible painterly brushstrokes, soft rim lighting, deep cinematic colour, storybook feeling, clean readable shapes, NOT 3D, NOT photorealistic, NOT flat vector. Original character design. TOBY is a small-medium mixed-breed Dominican family dog: short caramel-tan fur, cream-white muzzle, cream-white blaze between the eyes, cream chest and cream front paws, ONE darker chocolate-brown patch around the eye on the RIGHT side of the picture only, big round amber-brown eyes, black nose, the ear on the LEFT side of the picture is fully floppy, the ear on the RIGHT side of the picture stands half up with a folded tip, plain teal-blue collar. Character model sheet of TOBY on a plain light warm-grey background: four full-body views of exactly the same dog side by side, well separated: 1) sitting, facing the viewer, calm friendly face; 2) standing in three-quarter view, happy, tail up; 3) crouching low and frightened, ears pulled back, wide eyes; 4) curled up asleep with eyes closed. Same proportions, same markings, same teal collar in the four views. No text, no letters, no numbers, no logos, no signs, no watermark, no frame, no border. "
+    },
+    {
+      "name": "familia_hoja",
+      "reference_images": [
+        "image_requests/output/toby-petcalm-20261228-hojas/toby_hoja.png"
+      ],
+      "prompt": "Hand-painted 2D animated-film illustration, rich gouache and digital brush texture with visible painterly brushstrokes, soft rim lighting, deep cinematic colour, storybook feeling, clean readable shapes, NOT 3D, NOT photorealistic, NOT flat vector. Original character design. Same painting style as the reference image. Character model sheet of a Dominican family standing side by side, full body, facing the viewer, on a plain light warm-grey background, well separated: The FATHER is a Dominican man in his late 30s with brown skin, short black hair and a short neat beard, wearing a light-blue guayabera shirt and cream trousers. The MOTHER is a Dominican woman in her mid 30s with warm brown skin, long curly dark-brown hair, gold hoop earrings, wearing a simple coral-red knee-length dress. LUCIA is an 8-year-old Dominican girl with warm brown skin, two round curly afro puffs tied with teal bands, big dark eyes, wearing long yellow pajamas with small white stars and lilac slippers. Next to the girl sits the same dog as in the reference image. Friendly natural expressions, realistic human proportions slightly stylised. No text, no letters, no numbers, no logos, no signs, no watermark, no frame, no border. "
+    }
+  ],
+  "files": [
+    "toby_hoja.png",
+    "familia_hoja.png"
+  ],
+  "errors": {},
+  "status": "done"
+}

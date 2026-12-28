@@ -1,0 +1,31 @@
+{
+  "id": "toby-petcalm-20261228-tienda",
+  "mode": "lote",
+  "model": "standard",
+  "aspect": "9:16",
+  "reference_images": [],
+  "items": [
+    {
+      "name": "tienda",
+      "reference_images": [
+        "assets/petcolinas_reference/reception_desk.jpg",
+        "image_requests/output/toby-petcalm-20261228-escenas1/rincon.png"
+      ],
+      "prompt": "Hand-painted 2D animated-film illustration, rich gouache and digital brush texture with visible painterly brushstrokes, soft rim lighting, deep cinematic colour, storybook feeling, clean readable shapes, NOT 3D, NOT photorealistic, NOT flat vector. Original character design. Vertical 9:16 composition. Painted illustration, in exactly the painting style of the SECOND reference image, of the real small veterinary and pet shop of the FIRST reference photo, daytime, bright, clean and welcoming, NO people and NO animals: sage-green back wall, sky-blue wall on the left, reception counter with vertical reddish-brown wood slats and white top, light grey floor tiles, white shelves with colourful unlabelled pet products on the right. On the green back wall, in the upper centre, ONE big empty cream-white rounded-square sign board, perfectly flat, frontal and completely blank, about half of the picture width. On the blue wall to the left, below the level of the sign, a big round wall clock with a plain completely blank white face, no hands, no marks. No text, no letters, no numbers, no logos, no signs, no watermark, no frame, no border. "
+    },
+    {
+      "name": "radio",
+      "reference_images": [
+        "image_requests/output/toby-petcalm-20261228-escenas2/sofa.png",
+        "image_requests/output/toby-petcalm-20261228-hojas/familia_hoja.png"
+      ],
+      "prompt": "Hand-painted 2D animated-film illustration, rich gouache and digital brush texture with visible painterly brushstrokes, soft rim lighting, deep cinematic colour, storybook feeling, clean readable shapes, NOT 3D, NOT photorealistic, NOT flat vector. Original character design. Vertical 9:16 composition. Same Dominican living room, same old radio on the same small wooden side table and same painting style as the FIRST reference image. Close-up: the vintage radio fills the middle of the picture, its dial softly glowing; from the right edge the small hand and forearm of the little girl of the SECOND reference image (warm brown skin, yellow pajama sleeve with small white stars) reaches the big round knob of the radio with her fingertips to switch it off. Behind: mint-green wall and part of the mustard sofa, night, soft warm lamp light mixed with blue. Plenty of simple wall above the radio. Only the hand and forearm of the girl are visible. The dial has only plain lines. No text, no letters, no numbers, no logos, no signs, no watermark, no frame, no border. "
+    }
+  ],
+  "files": [
+    "tienda.png",
+    "radio.png"
+  ],
+  "errors": {},
+  "status": "done"
+}

@@ -1,0 +1,82 @@
+{
+  "id": "toby-petcalm-20261228-escenas1",
+  "mode": "lote",
+  "model": "standard",
+  "aspect": "9:16",
+  "reference_images": [],
+  "items": [
+    {
+      "name": "cama",
+      "reference_images": [
+        "image_requests/output/toby-petcalm-20261228-hojas/toby_hoja.png"
+      ],
+      "prompt": "Hand-painted 2D animated-film illustration, rich gouache and digital brush texture with visible painterly brushstrokes, soft rim lighting, deep cinematic colour, storybook feeling, clean readable shapes, NOT 3D, NOT photorealistic, NOT flat vector. Original character design. Vertical 9:16 composition. The dog is EXACTLY the dog TOBY of the model-sheet reference image: same caramel fur, same cream blaze and muzzle, same two chocolate-brown ears, same single dark brown patch around the eye on the right side of his face as seen in the sheet, same amber eyes, same plain teal collar; same painting style as the reference. Little girl's bedroom: soft lavender walls, dark wooden bed with a patchwork quilt in mustard, teal and cream, wooden floor, window with white curtains. Night. Camera resting on the floor, looking under the bed. LOWER HALF of the picture: the shadowy space under the wooden bed, and in the centre of it TOBY lies flat on the floor hiding, front paws forward, chin almost on the floor, ears pulled back, huge round frightened eyes wide open looking straight at the viewer with colourful reflections in them; his face is large, about half of the picture width, fully visible and clearly readable, lit by a soft blue and magenta glow. MIDDLE: the side of the bed with the quilt hanging over the edge. UPPER THIRD: above the bed, a wide window showing a deep blue night sky with big golden, magenta and teal fireworks and small palm tree silhouettes; simple uncluttered sky. Mysterious, tender, a little tense. No text, no letters, no numbers, no logos, no signs, no watermark, no frame, no border. "
+    },
+    {
+      "name": "debajo",
+      "reference_images": [
+        "image_requests/output/toby-petcalm-20261228-escenas1/cama.png"
+      ],
+      "prompt": "Hand-painted 2D animated-film illustration, rich gouache and digital brush texture with visible painterly brushstrokes, soft rim lighting, deep cinematic colour, storybook feeling, clean readable shapes, NOT 3D, NOT photorealistic, NOT flat vector. Original character design. Vertical 9:16 composition. Same bedroom, same bed and same painting style as the reference image, but NO dog and NO people. Point of view from deep UNDER the bed looking out toward the room: the TOP 30% of the picture is the dark wooden underside of the bed with the hanging fringe of the patchwork quilt along its lower edge; the BOTTOM 35% is the wooden floor going from dark in front to lit further away; in the MIDDLE band, between the quilt fringe and the floor, the bedroom is visible and brightly lit by warm lamp light: lavender wall, a small round rug, an open door in the background. Empty, nobody there. No text, no letters, no numbers, no logos, no signs, no watermark, no frame, no border. "
+    },
+    {
+      "name": "mama_ventana",
+      "reference_images": [
+        "image_requests/output/toby-petcalm-20261228-hojas/familia_hoja.png",
+        "image_requests/output/toby-petcalm-20261228-hojas/toby_hoja.png",
+        "image_requests/output/toby-petcalm-20261228-escenas1/cama.png"
+      ],
+      "prompt": "Hand-painted 2D animated-film illustration, rich gouache and digital brush texture with visible painterly brushstrokes, soft rim lighting, deep cinematic colour, storybook feeling, clean readable shapes, NOT 3D, NOT photorealistic, NOT flat vector. Original character design. Vertical 9:16 composition. The dog is EXACTLY the dog TOBY of the model-sheet reference image: same caramel fur, same cream blaze and muzzle, same two chocolate-brown ears, same single dark brown patch around the eye on the right side of his face as seen in the sheet, same amber eyes, same plain teal collar; same painting style as the reference. The woman is EXACTLY the mother of the family reference image (long curly dark-brown hair, warm brown skin, gold hoop earrings, coral-red dress). Same bedroom and same bed as in the third reference image. Night. Left half: the mother stands in profile next to the open window, one hand on the window frame and the other on the white curtain, about to close it; outside, colourful fireworks in the blue night sky cast coloured light on her. Right half, lower: the wooden bed with the patchwork quilt, and TOBY peeks out from under the bed, only his head and front paws visible, worried, looking up at her. Warm bedside lamp on. Full scene, nobody else. No text, no letters, no numbers, no logos, no signs, no watermark, no frame, no border. "
+    },
+    {
+      "name": "rincon",
+      "reference_images": [
+        "image_requests/output/toby-petcalm-20261228-hojas/toby_hoja.png",
+        "image_requests/output/toby-petcalm-20261228-hojas/familia_hoja.png"
+      ],
+      "prompt": "Hand-painted 2D animated-film illustration, rich gouache and digital brush texture with visible painterly brushstrokes, soft rim lighting, deep cinematic colour, storybook feeling, clean readable shapes, NOT 3D, NOT photorealistic, NOT flat vector. Original character design. Vertical 9:16 composition. The dog is EXACTLY the dog TOBY of the model-sheet reference image: same caramel fur, same cream blaze and muzzle, same two chocolate-brown ears, same single dark brown patch around the eye on the right side of his face as seen in the sheet, same amber eyes, same plain teal collar; same painting style as the reference. On his teal collar now hangs ONE round blank golden tag. Little girl's bedroom: soft lavender walls, dark wooden bed with a patchwork quilt in mustard, teal and cream, wooden floor, window with white curtains. Evening, warm golden lamp light, window closed and white curtains drawn. In a corner, a cosy dog den: a big soft cream cushion under a little tent made with the mustard and teal patchwork quilt, with a small plush toy and tiny warm string lights. TOBY sits on the cushion in the middle of the picture, seen from the front in three-quarter view, large in frame, relaxed and curious, looking at a small round brown soft chew treat held between two fingers by the mother's hand (warm brown skin, only the hand and forearm enter from the right edge). Lots of calm space above his head. No text, no letters, no numbers, no logos, no signs, no watermark, no frame, no border. "
+    },
+    {
+      "name": "duerme",
+      "reference_images": [
+        "image_requests/output/toby-petcalm-20261228-hojas/toby_hoja.png",
+        "image_requests/output/toby-petcalm-20261228-escenas1/rincon.png"
+      ],
+      "prompt": "Hand-painted 2D animated-film illustration, rich gouache and digital brush texture with visible painterly brushstrokes, soft rim lighting, deep cinematic colour, storybook feeling, clean readable shapes, NOT 3D, NOT photorealistic, NOT flat vector. Original character design. Vertical 9:16 composition. The dog is EXACTLY the dog TOBY of the model-sheet reference image: same caramel fur, same cream blaze and muzzle, same two chocolate-brown ears, same single dark brown patch around the eye on the right side of his face as seen in the sheet, same amber eyes, same plain teal collar; same painting style as the reference. On his teal collar hangs ONE round blank golden tag. Same cosy dog den and same bedroom as in the second reference image. Midnight, dim warm lamp and tiny string lights. TOBY sleeps peacefully curled up on the big cream cushion, eyes closed, small smile, a corner of the patchwork quilt covering his back, large in the LOWER HALF of the picture. UPPER HALF: the closed window with drawn white curtains, faintly glowing with soft blurred blue and pink light from outside, very calm and simple wall. Peaceful, tender. Nobody else. No text, no letters, no numbers, no logos, no signs, no watermark, no frame, no border. "
+    },
+    {
+      "name": "placa",
+      "reference_images": [
+        "image_requests/output/toby-petcalm-20261228-hojas/toby_hoja.png",
+        "image_requests/output/toby-petcalm-20261228-escenas1/rincon.png"
+      ],
+      "prompt": "Hand-painted 2D animated-film illustration, rich gouache and digital brush texture with visible painterly brushstrokes, soft rim lighting, deep cinematic colour, storybook feeling, clean readable shapes, NOT 3D, NOT photorealistic, NOT flat vector. Original character design. Vertical 9:16 composition. Extreme close-up of the chest and neck of the dog TOBY of the reference images: cream chest fur, lower part of the cream muzzle at the very top, teal collar across the upper part, and hanging from it in the exact centre of the picture ONE very large round shiny golden metal tag, facing the viewer, completely blank and smooth, about half of the picture width. Warm lamp light, soft blurred string lights in the background. No text, no letters, no numbers, no logos, no signs, no watermark, no frame, no border. "
+    },
+    {
+      "name": "plato",
+      "reference_images": [
+        "image_requests/output/toby-petcalm-20261228-hojas/toby_hoja.png"
+      ],
+      "prompt": "Hand-painted 2D animated-film illustration, rich gouache and digital brush texture with visible painterly brushstrokes, soft rim lighting, deep cinematic colour, storybook feeling, clean readable shapes, NOT 3D, NOT photorealistic, NOT flat vector. Original character design. Vertical 9:16 composition. Modest cosy Dominican family home at night on New Year's Eve: mint-green walls, terracotta patterned floor tiles, dark wooden furniture. NO dog and NO people. Camera at floor level in the living room. Foreground, lower third, centre: a big teal ceramic dog bowl FULL of brown kibble, untouched, sharp and detailed. Behind it, softer: the terracotta tile floor, a wooden rocking chair, a table with a New Year's dinner and candles, and on the right a patio door standing OPEN with a thin white curtain, deep blue night outside. Warm lamp light inside, cold blue light coming from the door. Lonely, intriguing mood. No text, no letters, no numbers, no logos, no signs, no watermark, no frame, no border. "
+    },
+    {
+      "name": "puerta",
+      "reference_images": [
+        "image_requests/output/toby-petcalm-20261228-escenas1/plato.png"
+      ],
+      "prompt": "Hand-painted 2D animated-film illustration, rich gouache and digital brush texture with visible painterly brushstrokes, soft rim lighting, deep cinematic colour, storybook feeling, clean readable shapes, NOT 3D, NOT photorealistic, NOT flat vector. Original character design. Vertical 9:16 composition. Same Dominican house and same painting style as the reference image, NO dog and NO people. Frontal view of the patio double door wide OPEN, filling most of the picture; two thin white curtains at the left and right sides blowing inward; terracotta tiles in front with a lone teal dog leash dropped on the floor. Through the open door: a small dark patio with potted plants and beyond it, low flat-roof houses with rooftop water tanks and palm trees in silhouette under a very large, clean, EMPTY deep blue night sky with a few stars (no fireworks, no moon). No text, no letters, no numbers, no logos, no signs, no watermark, no frame, no border. "
+    }
+  ],
+  "files": [
+    "cama.png",
+    "debajo.png",
+    "mama_ventana.png",
+    "rincon.png",
+    "duerme.png",
+    "placa.png",
+    "plato.png",
+    "puerta.png"
+  ],
+  "errors": {},
+  "status": "done"
+}
